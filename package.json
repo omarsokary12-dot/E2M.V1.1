@@ -1,0 +1,32 @@
+{
+  "name": "employee-2-manager",
+  "version": "2.1.0",
+  "description": "Employee 2 Manager (E2M): company-based employee operations and evidence-based task accountability",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "check": "node scripts/check-project.js",
+    "test:unit": "node --test tests/unit/auth-admin.test.js tests/security/security-regressions.test.js tests/unit/csv-validate.test.js tests/unit/db-reset-safety.test.js tests/unit/session-persistence.test.js tests/performance/navigation-loading.test.js tests/unit/visual-navigation-darkmode.test.js tests/unit/spa-navigation.test.js tests/unit/file-picker.test.js tests/unit/tasks-management-ui.test.js",
+    "test:db": "node --test tests/security/db-rls.test.js tests/security/storage-policies.test.js",
+    "test:security": "node --test tests/unit/auth-admin.test.js tests/security/security-regressions.test.js tests/security/api-hardening.test.js tests/security/db-rls.test.js tests/security/storage-policies.test.js tests/e2e/flows.test.js",
+    "test": "node --test tests/unit/auth-admin.test.js tests/security/security-regressions.test.js tests/unit/csv-validate.test.js tests/unit/db-reset-safety.test.js tests/unit/session-persistence.test.js tests/security/api-hardening.test.js tests/security/db-rls.test.js tests/security/storage-policies.test.js tests/e2e/flows.test.js tests/performance/navigation-loading.test.js tests/unit/visual-navigation-darkmode.test.js tests/unit/spa-navigation.test.js tests/unit/file-picker.test.js tests/unit/tasks-management-ui.test.js",
+    "report:security": "node scripts/security-report.js",
+    "test:ui": "python -m pytest tests/ui/test_ui_200.py -q",
+    "test:all": "npm test && npm run test:ui",
+    "test:security:unit": "node --test tests/unit/auth-admin.test.js tests/security/security-regressions.test.js tests/unit/csv-validate.test.js tests/unit/db-reset-safety.test.js tests/unit/session-persistence.test.js tests/performance/navigation-loading.test.js tests/unit/visual-navigation-darkmode.test.js tests/unit/spa-navigation.test.js tests/unit/file-picker.test.js tests/unit/tasks-management-ui.test.js",
+    "test:auth-admin": "node --test tests/unit/auth-admin.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.22.3"
+  },
+  "devDependencies": {
+    "chart.js": "^4.6.3",
+    "pg": "^8.23.1"
+  }
+}

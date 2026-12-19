@@ -1,0 +1,43 @@
+/* Legacy names used by the Part 3 feature modules, mapped onto the Part 2 tokens.
+   Loaded last on authenticated pages so one token system governs every screen, light or dark. */
+:root {
+  --navy: var(--e2m-navy);
+  --coral: var(--e2m-coral);
+  --teal: var(--e2m-teal);
+  --yellow: var(--e2m-yellow);
+  --orange: var(--e2m-orange);
+  --surface: var(--color-surface);
+  --surface-2: var(--color-surface-2);
+  --muted: var(--color-muted);
+  --border: var(--color-border);
+  --ink: var(--color-ink);
+  --bg: var(--color-bg);
+}
+
+/* Status and role badges (feature modules emit .badge.b-<status>). */
+.badge.b-approved, .badge.b-completed, .badge.b-active { background: var(--color-success-bg); color: var(--color-success); }
+.badge.b-assigned, .badge.b-in_progress { background: var(--color-info-bg); color: var(--color-info); }
+.badge.b-submitted_for_review, .badge.b-high { background: var(--color-warning-bg); color: var(--color-warning); }
+.badge.b-changes_requested, .badge.b-blocked, .badge.b-urgent, .badge.b-suspended { background: var(--color-danger-bg); color: var(--color-danger); }
+.badge.b-low, .badge.b-normal, .badge.b-employee { background: var(--color-neutral-bg); color: var(--color-neutral-ink); }
+.badge.b-owner, .badge.b-manager { background: var(--navy-50); color: var(--navy-700); }
+
+/* Empty state used by E2M.empty(). */
+.empty { display: grid; justify-items: center; gap: var(--space-2); padding: var(--space-10) var(--space-6); text-align: center; }
+.empty h3 { font-size: var(--text-lg); margin: 0; }
+.empty p { max-width: 44ch; margin: 0; }
+
+/* Toasts used by E2M.toast(). */
+.toast-wrap { position: fixed; inset-inline-end: var(--space-6); bottom: var(--space-6); z-index: var(--z-toast); display: grid; gap: var(--space-2); }
+.toast { background: var(--navy-700); color: #fff; padding: var(--space-3) var(--space-4); border-radius: var(--radius); box-shadow: var(--shadow-3); font-weight: var(--weight-medium); animation: e2m-toast-in var(--dur) var(--ease-out); }
+.toast.error { background: var(--color-danger); }
+.toast.out { opacity: 0; transform: translateY(6px); transition: opacity var(--dur-fast), transform var(--dur-fast); }
+@keyframes e2m-toast-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .toast { animation: none; } }
+
+/* Avatar colour buckets used by E2M.avatarHtml(). */
+.avatar.av-0 { background: var(--e2m-teal); }
+.avatar.av-1 { background: var(--e2m-navy); }
+.avatar.av-2 { background: var(--e2m-coral); }
+.avatar.av-3 { background: var(--e2m-yellow); color: var(--navy-700); }
+.avatar.av-4 { background: var(--e2m-orange); }

@@ -1,0 +1,38 @@
+body.admin-body { min-height: 100vh; background: #F3F5FC; color: #20234E; }
+.admin-topbar { height: 72px; display:flex; align-items:center; justify-content:space-between; gap:16px; padding:0 clamp(18px,4vw,56px); background:#fff; border-bottom:1px solid #E7EAF4; }
+.admin-brand { display:flex; align-items:center; gap:11px; text-decoration:none; color:#24274D; font-weight:750; letter-spacing:-.025em; }
+.admin-brand img { width:38px; height:38px; object-fit:contain; border-radius:11px; }
+.admin-top-actions { display:flex; align-items:center; gap:16px; }
+.admin-pill { display:inline-flex; align-items:center; gap:8px; padding:8px 12px; border:1px solid #E2E8F2; border-radius:999px; color:#606687; font-size:.8rem; background:#FBFCFF; }
+.admin-pill i { width:7px; height:7px; border-radius:50%; background:#20B2A7; box-shadow:0 0 0 4px rgba(32,178,167,.12); }
+.admin-wrap { width:min(1180px, calc(100% - 36px)); margin:0 auto; padding:46px 0 28px; }
+.admin-heading { display:flex; align-items:flex-end; justify-content:space-between; gap:24px; margin-bottom:24px; }
+.admin-kicker { margin:0 0 9px; color:#15988F; letter-spacing:.13em; font-size:.72rem; font-weight:800; }
+.admin-heading h1 { margin:0; color:#20234E; font-size:clamp(2rem,4vw,2.8rem); letter-spacing:-.055em; line-height:1.08; }
+.admin-subtitle { margin:11px 0 0; color:#727895; }
+.admin-alert { display:none; margin-bottom:20px; padding:13px 16px; border:1px solid #DCE5F1; border-radius:13px; background:#fff; color:#596080; font-size:.9rem; }
+.admin-alert[data-visible="true"] { display:block; }
+.admin-alert[data-kind="error"] { border-color:#F4CDCD; background:#FFF7F7; color:#9C3535; }
+.admin-alert[data-kind="ok"] { border-color:#CDEBE6; background:#F4FCFA; color:#176E68; }
+.admin-metrics { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
+.admin-metric { min-width:0; padding:21px 22px; border:1px solid #E5E9F3; border-radius:18px; background:#fff; box-shadow:0 8px 24px rgba(43,45,93,.045); }
+.admin-metric span { display:block; color:#707694; font-size:.84rem; font-weight:600; }
+.admin-metric strong { display:block; margin:13px 0 6px; color:#252951; font-size:2rem; letter-spacing:-.05em; font-variant-numeric:tabular-nums; }
+.admin-metric small { color:#9A9FB4; font-size:.75rem; }
+.admin-section { margin-top:24px; padding:24px; border:1px solid #E5E9F3; border-radius:18px; background:#fff; box-shadow:0 8px 24px rgba(43,45,93,.04); }
+.admin-section-head { display:flex; align-items:flex-start; justify-content:space-between; gap:16px; margin-bottom:20px; }
+.admin-section h2 { margin:0; color:#292D55; font-size:1.1rem; letter-spacing:-.02em; }
+.admin-section p { margin:7px 0 0; color:#7A809D; font-size:.86rem; line-height:1.65; }
+.admin-updated { color:#9A9FB4; font-size:.76rem; }
+.admin-services { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; }
+.admin-service { display:grid; gap:10px; padding:15px; border-radius:13px; background:#F8F9FD; }
+.admin-service span { color:#8187A1; font-size:.78rem; }
+.admin-service strong { color:#3C4269; font-size:.83rem; line-height:1.4; }
+.admin-service strong[data-state="ok"] { color:#138579; }
+.admin-service strong[data-state="bad"] { color:#B44747; }
+.admin-security-note { display:flex; align-items:flex-start; gap:15px; background:linear-gradient(125deg,#FAFCFF,#F3FAF9); }
+.admin-note-icon { display:grid; place-items:center; flex:none; width:38px; height:38px; border-radius:12px; background:#DFF5F1; color:#137B73; font-weight:900; }
+.admin-security-note p { max-width:850px; }
+.admin-footer { padding:26px 0 4px; color:#9A9FB4; font-size:.76rem; text-align:center; }
+@media(max-width:760px) { .admin-wrap { padding-top:30px; } .admin-heading { align-items:flex-start; flex-direction:column; } .admin-metrics { grid-template-columns:repeat(2,minmax(0,1fr)); } .admin-services { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:460px) { .admin-topbar { height:auto; min-height:64px; padding:12px 16px; } .admin-pill { display:none; } .admin-brand { font-size:.85rem; } .admin-brand img { width:32px; height:32px; } .admin-wrap { width:calc(100% - 24px); padding-top:24px; } .admin-metrics { gap:10px; } .admin-metric { padding:16px; } .admin-metric strong { font-size:1.65rem; } .admin-section { padding:18px; } .admin-services { grid-template-columns:1fr 1fr; } }

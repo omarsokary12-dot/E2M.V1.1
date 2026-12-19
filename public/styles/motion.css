@@ -1,0 +1,105 @@
+/* ==========================================================================
+   Motion system
+   Rules: animate transform and opacity only; durations 80–480ms; no looping
+   decoration; no blur or large filter animation. JS (motion.js) adds the
+   .is-entered class and sets --i (stagger index) on children.
+   Reduced motion is applied at the bottom of this file and in responsive.css.
+   ========================================================================== */
+
+/* Page entrance: a whole page fades and lifts slightly once. */
+.page-enter { animation: e2m-page-in var(--dur-slow) var(--ease-out) both; }
+@keyframes e2m-page-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.page-leave { animation: e2m-page-out var(--dur-fast) var(--ease-in) both; }
+@keyframes e2m-page-out { to { opacity: 0; transform: translateY(-4px); } }
+
+/* Reveal on scroll. Initial state only applies when JS is available (html.js). */
+html.js .reveal { opacity: 0; transform: translateY(var(--motion-distance)); transition: opacity var(--dur-slow) var(--ease-out), transform var(--dur-slow) var(--ease-out); transition-delay: calc(var(--i, 0) * var(--dur-stagger)); }
+html.js .reveal.is-revealed { opacity: 1; transform: none; }
+html.js .reveal-fade { transform: none; }
+
+/* Group stagger: children of [data-stagger] enter in sequence once the group is seen. */
+html.js [data-stagger] > * { opacity: 0; transform: translateY(8px); transition: opacity var(--dur) var(--ease-out), transform var(--dur) var(--ease-out); transition-delay: calc(var(--i, 0) * var(--dur-stagger)); }
+html.js [data-stagger].is-revealed > * { opacity: 1; transform: none; }
+
+/* Chart and progress entrances. Values come from real data via JS. */
+.progress > span { transition: transform var(--dur-slow) var(--ease-out); }
+.progress:not(.is-measured) > span { transform: scaleX(0); }
+.bar-chart .bar { transform-origin: bottom; transform: scaleY(0); transition: transform var(--dur-slow) var(--ease-out); transition-delay: calc(var(--i, 0) * 40ms); }
+.bar-chart.is-drawn .bar { transform: scaleY(1); }
+.line-chart path.draw { stroke-dasharray: var(--len, 1000); stroke-dashoffset: var(--len, 1000); transition: stroke-dashoffset 900ms var(--ease-out); }
+.line-chart.is-drawn path.draw { stroke-dashoffset: 0; }
+
+/* Buttons: pressed feedback is in components.css; focus ring fades in. */
+.btn, .icon-btn, .choice span { will-change: auto; }
+
+/* Modal / drawer / toast / menu enter-exit states, set by ui.js. */
+.overlay-anim-in .modal { animation: e2m-modal-in var(--dur) var(--ease-spring) both; }
+.overlay-anim-in .modal-backdrop, .overlay-anim-in .drawer-backdrop { animation: e2m-fade-in var(--dur) var(--ease-out) both; }
+.overlay-anim-out .modal { animation: e2m-modal-out var(--dur-fast) var(--ease-in) both; }
+.overlay-anim-out .modal-backdrop, .overlay-anim-out .drawer-backdrop { animation: e2m-fade-out var(--dur-fast) var(--ease-in) both; }
+@keyframes e2m-modal-in { from { opacity: 0; transform: translateY(12px) scale(.98); } to { opacity: 1; transform: none; } }
+@keyframes e2m-modal-out { to { opacity: 0; transform: translateY(8px) scale(.985); } }
+@keyframes e2m-fade-out { to { opacity: 0; } }
+.overlay-anim-in .drawer { animation: e2m-drawer-in var(--dur) var(--ease-out) both; }
+.overlay-anim-out .drawer { animation: e2m-drawer-out var(--dur-fast) var(--ease-in) both; }
+@keyframes e2m-drawer-in { from { transform: translateX(100%); } to { transform: none; } }
+@keyframes e2m-drawer-out { to { transform: translateX(100%); } }
+[dir="rtl"] .overlay-anim-in .drawer { animation-name: e2m-drawer-in-rtl; }
+@keyframes e2m-drawer-in-rtl { from { transform: translateX(-100%); } to { transform: none; } }
+
+.toast { animation: e2m-toast-in var(--dur) var(--ease-spring) both; }
+.toast.is-leaving { animation: e2m-toast-out var(--dur-fast) var(--ease-in) both; }
+@keyframes e2m-toast-in { from { opacity: 0; transform: translateY(14px) scale(.98); } to { opacity: 1; transform: none; } }
+@keyframes e2m-toast-out { to { opacity: 0; transform: translateY(6px) scale(.98); } }
+
+.menu.is-open { animation: e2m-menu-in var(--dur-fast) var(--ease-out) both; transform-origin: top right; }
+@keyframes e2m-menu-in { from { opacity: 0; transform: translateY(-4px) scale(.98); } to { opacity: 1; transform: none; } }
+.tooltip.is-open { animation: e2m-fade-in var(--dur-instant) var(--ease-out) both; }
+
+/* Accordion: height driven by JS using a measured height; fallback is instant. */
+.accordion-panel { overflow: hidden; transition: height var(--dur) var(--ease-out); }
+.accordion-panel[hidden] { display: block; height: 0; }
+.accordion-trigger .chev { transition: transform var(--dur) var(--ease-out); }
+.accordion-trigger[aria-expanded="true"] .chev { transform: rotate(180deg); }
+
+/* Sidebar nav feedback and mobile drawer slide */
+.app-nav a { transition: background-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out), transform var(--dur-instant) var(--ease-out); }
+.app-nav a:active { transform: scale(.98); }
+.app-nav a .nav-icon { transition: transform var(--dur) var(--ease-spring); }
+.app-nav a:hover .nav-icon { transform: translateX(2px); }
+
+/* Form validation shake, once, for invalid submissions. */
+.field.is-shake { animation: e2m-shake 320ms var(--ease-out); }
+@keyframes e2m-shake { 20%, 60% { transform: translateX(-4px); } 40%, 80% { transform: translateX(4px); } }
+
+/* Selected-state transitions on segmented and choice controls are in components.css */
+.segmented button { transition: background-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out), box-shadow var(--dur) var(--ease-out); }
+
+/* Click feedback for cards and clickable rows */
+.card-interactive:active { transform: translateY(0) scale(.995); }
+
+/* Table value change flash (uses background colour only). */
+@keyframes e2m-value-flash { from { background-color: var(--color-selected); } to { background-color: transparent; } }
+.value-changed { animation: e2m-value-flash var(--dur-slow) var(--ease-out) both; }
+
+/* Subtle focus pulse for newly inserted interactive content (one-shot). */
+.attention { animation: e2m-attention 700ms var(--ease-out) 1; }
+@keyframes e2m-attention { 0% { box-shadow: 0 0 0 0 rgba(32,178,167,.45); } 100% { box-shadow: 0 0 0 12px rgba(32,178,167,0); } }
+
+/* Reduced motion: remove movement and looping; keep instant state changes so
+   feedback still works. Opacity-only fades are kept for toasts and alerts. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 1ms !important; animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important; transition-delay: 0ms !important;
+    scroll-behavior: auto !important;
+  }
+  html.js .reveal, html.js [data-stagger] > * { transform: none; }
+  .skeleton::after { animation: none; }
+  .spinner { animation-duration: 1.4s !important; animation-iteration-count: infinite !important; }
+  .page-enter, .page-leave { animation: none; }
+  .bar-chart .bar { transform: scaleY(1); }
+  .line-chart path.draw { stroke-dashoffset: 0; }
+  .progress > span { transform: scaleX(var(--p, 0)); }
+  .toast, .menu.is-open, .tooltip.is-open, .field.is-shake { transform: none !important; }
+}

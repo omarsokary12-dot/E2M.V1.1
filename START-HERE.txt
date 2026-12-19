@@ -1,0 +1,23 @@
+EMPLOYEE 2 MANAGER — PREMIUM PULSE UPDATE
+
+1) Extract this ZIP into a new folder.
+2) Open the extracted folder itself in VS Code. package.json is at this folder's root.
+3) Copy your existing .env from the previous E2M project into this folder. Do not copy .env.example over it and do not share .env.
+   If you do not have a real .env yet, copy .env.example to .env and enter the real Supabase values.
+4) Open Terminal in this folder and run:
+      npm install
+      npm start
+5) Open http://localhost:3000
+
+SIGN-IN PERSISTENCE
+- After a successful sign-in, E2M keeps a server-managed HttpOnly session cookie for up to 30 days.
+- When you revisit Login or Sign Up with a valid session, E2M checks the session and redirects to your workspace.
+- If Supabase email confirmation is enabled, confirm your email and sign in once first.
+- Logout, revoked/expired Supabase sessions, or cleared browser cookies require another sign-in.
+
+SECURITY
+- The ZIP does not include .env or node_modules.
+- Never put SUPABASE_SERVICE_ROLE_KEY or GEMINI_API_KEY in public/ or browser JavaScript.
+- Database integration tests require a separate disposable test database; they are not run against your live company data.
+
+See README.md and docs/qa/PREMIUM-PULSE-SESSION-UPDATE.md for details and test results.

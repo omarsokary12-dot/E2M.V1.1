@@ -1,0 +1,2168 @@
+
+> employee-2-manager@2.1.0 test
+> node --test tests/security/security-regressions.test.js tests/unit/csv-validate.test.js tests/unit/db-reset-safety.test.js tests/security/api-hardening.test.js tests/security/db-rls.test.js tests/security/storage-policies.test.js tests/e2e/flows.test.js
+
+TAP version 13
+# Subtest: E2E-01 company signup succeeds with a profile photo and returns a session
+ok 1 - E2E-01 company signup succeeds with a profile photo and returns a session # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 1.645995
+  type: 'test'
+  ...
+# Subtest: E2E-02 the company code is revealed only once
+ok 2 - E2E-02 the company code is revealed only once # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.243128
+  type: 'test'
+  ...
+# Subtest: E2E-03 employee signup with the code joins as an employee
+ok 3 - E2E-03 employee signup with the code joins as an employee # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.141995
+  type: 'test'
+  ...
+# Subtest: E2E-04 the owner directory shows email addresses
+ok 4 - E2E-04 the owner directory shows email addresses # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.130598
+  type: 'test'
+  ...
+# Subtest: E2E-05 an employee cannot open the directory with emails
+ok 5 - E2E-05 an employee cannot open the directory with emails # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.142686
+  type: 'test'
+  ...
+# Subtest: E2E-06 colleague list for employees contains names but no email addresses
+ok 6 - E2E-06 colleague list for employees contains names but no email addresses # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.227485
+  type: 'test'
+  ...
+# Subtest: E2E-07 signup without a profile photo is refused before anything is created
+ok 7 - E2E-07 signup without a profile photo is refused before anything is created # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.205491
+  type: 'test'
+  ...
+# Subtest: E2E-08 an employee cannot create a task
+ok 8 - E2E-08 an employee cannot create a task # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.340897
+  type: 'test'
+  ...
+# Subtest: E2E-09 the owner creates a task assigned to an employee
+ok 9 - E2E-09 the owner creates a task assigned to an employee # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.409811
+  type: 'test'
+  ...
+# Subtest: E2E-10 the assignee sees the task and their own assignment
+ok 10 - E2E-10 the assignee sees the task and their own assignment # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.278643
+  type: 'test'
+  ...
+# Subtest: E2E-11 the assignee starts, reports progress and submits for review
+ok 11 - E2E-11 the assignee starts, reports progress and submits for review # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.130478
+  type: 'test'
+  ...
+# Subtest: E2E-12 the employee cannot approve their own submission
+ok 12 - E2E-12 the employee cannot approve their own submission # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.094874
+  type: 'test'
+  ...
+# Subtest: E2E-13 the owner requests changes and the assignee revises and resubmits
+ok 13 - E2E-13 the owner requests changes and the assignee revises and resubmits # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.093943
+  type: 'test'
+  ...
+# Subtest: E2E-14 the owner approves and completes; the task reaches completed
+ok 14 - E2E-14 the owner approves and completes; the task reaches completed # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.088935
+  type: 'test'
+  ...
+# Subtest: E2E-15 task detail includes timeline, comments and assignee progress
+ok 15 - E2E-15 task detail includes timeline, comments and assignee progress # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.075445
+  type: 'test'
+  ...
+# Subtest: E2E-16 evidence links must use https
+ok 16 - E2E-16 evidence links must use https # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.03945
+  type: 'test'
+  ...
+# Subtest: E2E-17 a task with an impossible due date is rejected with a clear message
+ok 17 - E2E-17 a task with an impossible due date is rejected with a clear message # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.032359
+  type: 'test'
+  ...
+# Subtest: E2E-18 direct messages between teammates work and unread counts update
+ok 18 - E2E-18 direct messages between teammates work and unread counts update # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.031748
+  type: 'test'
+  ...
+# Subtest: E2E-19 a manager cannot read a private conversation between two employees
+ok 19 - E2E-19 a manager cannot read a private conversation between two employees # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.031989
+  type: 'test'
+  ...
+# Subtest: E2E-20 notifications reach the assignee and can be marked read
+ok 20 - E2E-20 notifications reach the assignee and can be marked read # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.030526
+  type: 'test'
+  ...
+# Subtest: E2E-21 analytics count only what the caller can see
+ok 21 - E2E-21 analytics count only what the caller can see # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.030066
+  type: 'test'
+  ...
+# Subtest: E2E-22 CSV export is allowed to the owner and refused to an employee
+ok 22 - E2E-22 CSV export is allowed to the owner and refused to an employee # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.103327
+  type: 'test'
+  ...
+# Subtest: E2E-23 cross-site state changes without the custom header are blocked
+ok 23 - E2E-23 cross-site state changes without the custom header are blocked # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.043485
+  type: 'test'
+  ...
+# Subtest: E2E-24 an invite code can be rotated, and the old code stops working
+ok 24 - E2E-24 an invite code can be rotated, and the old code stops working # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.033511
+  type: 'test'
+  ...
+# Subtest: E2E-25 the AI assistant answers, persists both turns and uses only the caller's tasks
+ok 25 - E2E-25 the AI assistant answers, persists both turns and uses only the caller's tasks # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.031538
+  type: 'test'
+  ...
+# Subtest: E2E-26 the AI assistant can be cleared by its owner
+ok 26 - E2E-26 the AI assistant can be cleared by its owner # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.030957
+  type: 'test'
+  ...
+# Subtest: E2E-27 the Gemini key is never returned by any endpoint
+ok 27 - E2E-27 the Gemini key is never returned by any endpoint # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.031407
+  type: 'test'
+  ...
+# Subtest: E2E-28 sign out clears the session cookie and blocks further access
+ok 28 - E2E-28 sign out clears the session cookie and blocks further access # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.030165
+  type: 'test'
+  ...
+# Subtest: E2E-29 wrong password returns a generic message, not account details
+ok 29 - E2E-29 wrong password returns a generic message, not account details # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.029866
+  type: 'test'
+  ...
+# Subtest: E2E-30 security headers are present on the API and pages
+ok 30 - E2E-30 security headers are present on the API and pages # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.131018
+  type: 'test'
+  ...
+# Subtest: E2E-31 an assignee uploads a PDF as evidence and it is stored privately
+ok 31 - E2E-31 an assignee uploads a PDF as evidence and it is stored privately # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.091109
+  type: 'test'
+  ...
+# Subtest: E2E-32 a file whose bytes do not match its declared type is refused
+ok 32 - E2E-32 a file whose bytes do not match its declared type is refused # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.037617
+  type: 'test'
+  ...
+# Subtest: E2E-33 a non-assignee cannot attach a file; the stored file is removed again
+ok 33 - E2E-33 a non-assignee cannot attach a file; the stored file is removed again # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.030076
+  type: 'test'
+  ...
+# Subtest: E2E-34 the assignee can get a short-lived download link for their file
+ok 34 - E2E-34 the assignee can get a short-lived download link for their file # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.054253
+  type: 'test'
+  ...
+# Subtest: E2E-35 a dependency can be added, shown with its status, and removed
+ok 35 - E2E-35 a dependency can be added, shown with its status, and removed # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.034582
+  type: 'test'
+  ...
+# Subtest: E2E-36 a dependency loop is refused with a clear message
+ok 36 - E2E-36 a dependency loop is refused with a clear message # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.030907
+  type: 'test'
+  ...
+# Subtest: E2E-37 starting a task is refused until its dependency is complete
+ok 37 - E2E-37 starting a task is refused until its dependency is complete # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.030757
+  type: 'test'
+  ...
+# Subtest: E2E-38 the owner saves a task template and it appears in the list
+ok 38 - E2E-38 the owner saves a task template and it appears in the list # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.029274
+  type: 'test'
+  ...
+# Subtest: E2E-39 an employee cannot save or delete a template
+ok 39 - E2E-39 an employee cannot save or delete a template # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.028923
+  type: 'test'
+  ...
+# Subtest: E2E-40 sign-up accepts a 1.9 MB profile photo (not refused as too large)
+ok 40 - E2E-40 sign-up accepts a 1.9 MB profile photo (not refused as too large) # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.029175
+  type: 'test'
+  ...
+# Subtest: HARD-01 CSP forbids inline scripts and any framing
+ok 41 - HARD-01 CSP forbids inline scripts and any framing # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 2.689037
+  type: 'test'
+  ...
+# Subtest: HARD-02 Referrer-Policy and Permissions-Policy are set
+ok 42 - HARD-02 Referrer-Policy and Permissions-Policy are set # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.240074
+  type: 'test'
+  ...
+# Subtest: HARD-03 X-Powered-By fingerprint is removed
+ok 43 - HARD-03 X-Powered-By fingerprint is removed # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.202577
+  type: 'test'
+  ...
+# Subtest: HARD-04 HSTS is not sent over plain HTTP (local development)
+ok 44 - HARD-04 HSTS is not sent over plain HTTP (local development) # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.137638
+  type: 'test'
+  ...
+# Subtest: HARD-05 no CORS allowance is granted to a foreign origin
+ok 45 - HARD-05 no CORS allowance is granted to a foreign origin # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.134594
+  type: 'test'
+  ...
+# Subtest: HARD-06 a state-changing request from a foreign origin is refused even with the header
+ok 46 - HARD-06 a state-changing request from a foreign origin is refused even with the header # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.123027
+  type: 'test'
+  ...
+# Subtest: HARD-07 a state-changing request without the custom header is refused
+ok 47 - HARD-07 a state-changing request without the custom header is refused # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.239703
+  type: 'test'
+  ...
+# Subtest: HARD-08 malformed JSON gets a clean 400 with no stack trace
+ok 48 - HARD-08 malformed JSON gets a clean 400 with no stack trace # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.418714
+  type: 'test'
+  ...
+# Subtest: HARD-09 an oversized JSON body is refused with 413
+ok 49 - HARD-09 an oversized JSON body is refused with 413 # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.44844
+  type: 'test'
+  ...
+# Subtest: HARD-10 unknown API routes return a JSON 404
+ok 50 - HARD-10 unknown API routes return a JSON 404 # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.302108
+  type: 'test'
+  ...
+# Subtest: HARD-11 a method mismatch on a known route is not served
+ok 51 - HARD-11 a method mismatch on a known route is not served # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.109616
+  type: 'test'
+  ...
+# Subtest: HARD-12 dotfiles such as .env are never served
+ok 52 - HARD-12 dotfiles such as .env are never served # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.098048
+  type: 'test'
+  ...
+# Subtest: HARD-13 the server does not expose secret values in any public response
+ok 53 - HARD-13 the server does not expose secret values in any public response # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.087052
+  type: 'test'
+  ...
+# Subtest: HARD-14 error responses for unauthenticated calls are generic
+ok 54 - HARD-14 error responses for unauthenticated calls are generic # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.108735
+  type: 'test'
+  ...
+# Subtest: HARD-15 a forged session cookie is rejected
+ok 55 - HARD-15 a forged session cookie is rejected # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.083797
+  type: 'test'
+  ...
+# Subtest: HARD-16 the session cookie is HttpOnly and SameSite=Strict
+ok 56 - HARD-16 the session cookie is HttpOnly and SameSite=Strict # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.082855
+  type: 'test'
+  ...
+# Subtest: HARD-17 the AI route refuses an empty message
+ok 57 - HARD-17 the AI route refuses an empty message # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.103327
+  type: 'test'
+  ...
+# Subtest: HARD-18 the AI route refuses a message over 2000 characters
+ok 58 - HARD-18 the AI route refuses a message over 2000 characters # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.083657
+  type: 'test'
+  ...
+# Subtest: HARD-19 AI conversation history is read from the database, not from the browser
+ok 59 - HARD-19 AI conversation history is read from the database, not from the browser # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.083547
+  type: 'test'
+  ...
+# Subtest: HARD-20 prompt injection in a task title is framed as data in the system instruction
+ok 60 - HARD-20 prompt injection in a task title is framed as data in the system instruction # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.957842
+  type: 'test'
+  ...
+# Subtest: HARD-21 the Gemini upstream error does not leak details to the browser
+ok 61 - HARD-21 the Gemini upstream error does not leak details to the browser # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.051798
+  type: 'test'
+  ...
+# Subtest: RL-01 a limiter allows up to its maximum then blocks
+ok 62 - RL-01 a limiter allows up to its maximum then blocks
+  ---
+  duration_ms: 0.292243
+  type: 'test'
+  ...
+# Subtest: RL-02 limits are per key (one user does not block another)
+ok 63 - RL-02 limits are per key (one user does not block another)
+  ---
+  duration_ms: 0.12517
+  type: 'test'
+  ...
+# Subtest: RL-03 the window resets after it expires
+ok 64 - RL-03 the window resets after it expires
+  ---
+  duration_ms: 41.400983
+  type: 'test'
+  ...
+# Subtest: SEC-A-DB-01 company signup creates exactly one workspace with the creator as owner
+ok 65 - SEC-A-DB-01 company signup creates exactly one workspace with the creator as owner # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 1.57631
+  type: 'test'
+  ...
+# Subtest: SEC-A-DB-02 company signup seeds the required job titles including CEO and Employee
+ok 66 - SEC-A-DB-02 company signup seeds the required job titles including CEO and Employee # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.154995
+  type: 'test'
+  ...
+# Subtest: SEC-A-DB-03 employee signup with a valid code joins that company as employee
+ok 67 - SEC-A-DB-03 employee signup with a valid code joins that company as employee # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.072369
+  type: 'test'
+  ...
+# Subtest: SEC-A-DB-04 employee signup with an unknown code creates no account
+ok 68 - SEC-A-DB-04 employee signup with an unknown code creates no account # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.147624
+  type: 'test'
+  ...
+# Subtest: SEC-A-DB-05 employee signup with a revoked code fails
+ok 69 - SEC-A-DB-05 employee signup with a revoked code fails # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 1.104835
+  type: 'test'
+  ...
+# Subtest: SEC-A-DB-06 employee signup with an expired code fails
+ok 70 - SEC-A-DB-06 employee signup with an expired code fails # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.097458
+  type: 'test'
+  ...
+# Subtest: SEC-A-DB-07 employee signup fails once a code reaches its usage limit
+ok 71 - SEC-A-DB-07 employee signup fails once a code reaches its usage limit # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.149997
+  type: 'test'
+  ...
+# Subtest: SEC-A-DB-08 the one-time onboarding code can be read exactly once
+ok 72 - SEC-A-DB-08 the one-time onboarding code can be read exactly once # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.357522
+  type: 'test'
+  ...
+# Subtest: SEC-A-DB-09 anonymous visitors cannot call get_onboarding_code
+ok 73 - SEC-A-DB-09 anonymous visitors cannot call get_onboarding_code # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.36997
+  type: 'test'
+  ...
+# Subtest: SEC-A-DB-10 check_invite_code is callable by anonymous visitors and reports validity only
+ok 74 - SEC-A-DB-10 check_invite_code is callable by anonymous visitors and reports validity only # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.237891
+  type: 'test'
+  ...
+# Subtest: SEC-A-DB-11 check_invite_code rejects a random code for anonymous visitors
+ok 75 - SEC-A-DB-11 check_invite_code rejects a random code for anonymous visitors # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.63272
+  type: 'test'
+  ...
+# Subtest: SEC-A-DB-12 invite code matching ignores case and whitespace (variant 1)
+ok 76 - SEC-A-DB-12 invite code matching ignores case and whitespace (variant 1) # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.079951
+  type: 'test'
+  ...
+# Subtest: SEC-A-DB-13 invite code matching ignores case and whitespace (variant 2)
+ok 77 - SEC-A-DB-13 invite code matching ignores case and whitespace (variant 2) # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.073882
+  type: 'test'
+  ...
+# Subtest: SEC-A-DB-14 invite code matching ignores case and whitespace (variant 3)
+ok 78 - SEC-A-DB-14 invite code matching ignores case and whitespace (variant 3) # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.089816
+  type: 'test'
+  ...
+# Subtest: SEC-A-DB-15 generated invite codes follow the E2M-XXXX-XXXX-XXXX format (sampled 25 times)
+ok 79 - SEC-A-DB-15 generated invite codes follow the E2M-XXXX-XXXX-XXXX format (sampled 25 times) # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.161155
+  type: 'test'
+  ...
+# Subtest: SEC-A-DB-16 the raw invitation code is never stored; only a SHA-256 hash and a 4-character hint
+ok 80 - SEC-A-DB-16 the raw invitation code is never stored; only a SHA-256 hash and a 4-character hint # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.065029
+  type: 'test'
+  ...
+# Subtest: SEC-A-DB-17 rotating the code revokes the previous code immediately
+ok 81 - SEC-A-DB-17 rotating the code revokes the previous code immediately # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.060231
+  type: 'test'
+  ...
+# Subtest: SEC-A-DB-18 an employee cannot rotate the company invitation code
+ok 82 - SEC-A-DB-18 an employee cannot rotate the company invitation code # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.054432
+  type: 'test'
+  ...
+# Subtest: SEC-A-DB-19 a company name shorter than two characters is rejected at signup
+ok 83 - SEC-A-DB-19 a company name shorter than two characters is rejected at signup # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.05252
+  type: 'test'
+  ...
+# Subtest: SEC-A-DB-20 an account can belong to only one company (second membership is rejected)
+ok 84 - SEC-A-DB-20 an account can belong to only one company (second membership is rejected) # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.052189
+  type: 'test'
+  ...
+# Subtest: SEC-A-DB-21 a user cannot change their own profile id or email
+ok 85 - SEC-A-DB-21 a user cannot change their own profile id or email # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.050516
+  type: 'test'
+  ...
+# Subtest: SEC-A-DB-22 a user can update their own display name
+ok 86 - SEC-A-DB-22 a user can update their own display name # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.056766
+  type: 'test'
+  ...
+# Subtest: SEC-B-DB-01 an employee cannot read another company's workspace row
+ok 87 - SEC-B-DB-01 an employee cannot read another company's workspace row # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.054602
+  type: 'test'
+  ...
+# Subtest: SEC-B-DB-02 an owner cannot read another company's tasks
+ok 88 - SEC-B-DB-02 an owner cannot read another company's tasks # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.067953
+  type: 'test'
+  ...
+# Subtest: SEC-B-DB-03 an employee cannot read another company's team directory
+ok 89 - SEC-B-DB-03 an employee cannot read another company's team directory # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.053831
+  type: 'test'
+  ...
+# Subtest: SEC-B-DB-04 an owner cannot read a profile belonging to another company
+ok 90 - SEC-B-DB-04 an owner cannot read a profile belonging to another company # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.095214
+  type: 'test'
+  ...
+# Subtest: SEC-B-DB-05 an owner cannot read another company's invitation codes
+ok 91 - SEC-B-DB-05 an owner cannot read another company's invitation codes # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.0591
+  type: 'test'
+  ...
+# Subtest: SEC-B-DB-06 an owner cannot read another company's audit log
+ok 92 - SEC-B-DB-06 an owner cannot read another company's audit log # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.068133
+  type: 'test'
+  ...
+# Subtest: SEC-B-DB-07 an owner cannot create a task in another company
+ok 93 - SEC-B-DB-07 an owner cannot create a task in another company # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.056516
+  type: 'test'
+  ...
+# Subtest: SEC-B-DB-08 a task cannot be assigned to a user from another company
+ok 94 - SEC-B-DB-08 a task cannot be assigned to a user from another company # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.182898
+  type: 'test'
+  ...
+# Subtest: SEC-B-DB-09 a conversation cannot include a user from another company
+ok 95 - SEC-B-DB-09 a conversation cannot include a user from another company # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.064358
+  type: 'test'
+  ...
+# Subtest: SEC-B-DB-10 a message cannot be inserted into a conversation from another workspace
+ok 96 - SEC-B-DB-10 a message cannot be inserted into a conversation from another workspace # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.037456
+  type: 'test'
+  ...
+# Subtest: SEC-B-DB-11 a task cannot be moved to another workspace by updating its workspace_id
+ok 97 - SEC-B-DB-11 a task cannot be moved to another workspace by updating its workspace_id # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.03311
+  type: 'test'
+  ...
+# Subtest: SEC-B-DB-12 a task cannot be reassigned to another creator by updating created_by
+ok 98 - SEC-B-DB-12 a task cannot be reassigned to another creator by updating created_by # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.098029
+  type: 'test'
+  ...
+# Subtest: SEC-B-DB-13 a suspended member loses access to company data immediately
+ok 99 - SEC-B-DB-13 a suspended member loses access to company data immediately # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.101534
+  type: 'test'
+  ...
+# Subtest: SEC-B-DB-14 a suspended member cannot send messages
+ok 100 - SEC-B-DB-14 a suspended member cannot send messages # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.220534
+  type: 'test'
+  ...
+# Subtest: SEC-B-DB-15 notifications belong to their recipient only
+ok 101 - SEC-B-DB-15 notifications belong to their recipient only # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.091078
+  type: 'test'
+  ...
+# Subtest: SEC-B-DB-16 a user cannot mark another user's notification as read
+ok 102 - SEC-B-DB-16 a user cannot mark another user's notification as read # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.505737
+  type: 'test'
+  ...
+# Subtest: SEC-B-DB-17 an employee cannot read another employee's assignments without a task permission
+ok 103 - SEC-B-DB-17 an employee cannot read another employee's assignments without a task permission # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.134213
+  type: 'test'
+  ...
+# Subtest: SEC-B-DB-18 a department from another company cannot be used on a task
+ok 104 - SEC-B-DB-18 a department from another company cannot be used on a task # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.106462
+  type: 'test'
+  ...
+# Subtest: SEC-B-DB-19 anonymous visitors see zero tasks (fail closed: permission denied or zero rows)
+ok 105 - SEC-B-DB-19 anonymous visitors see zero tasks (fail closed: permission denied or zero rows) # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.148775
+  type: 'test'
+  ...
+# Subtest: SEC-B-DB-20 anonymous visitors see zero profiles and zero workspaces
+ok 106 - SEC-B-DB-20 anonymous visitors see zero profiles and zero workspaces # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.09269
+  type: 'test'
+  ...
+# Subtest: SEC-C-DB-01 the company creator holds the owner role
+ok 107 - SEC-C-DB-01 the company creator holds the owner role # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.08563
+  type: 'test'
+  ...
+# Subtest: SEC-C-DB-02 an employee cannot create a task
+ok 108 - SEC-C-DB-02 an employee cannot create a task # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.100332
+  type: 'test'
+  ...
+# Subtest: SEC-C-DB-03 an employee cannot assign a task to colleagues even with task creation
+ok 109 - SEC-C-DB-03 an employee cannot assign a task to colleagues even with task creation # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.093642
+  type: 'test'
+  ...
+# Subtest: SEC-C-DB-04 an employee cannot promote themselves by updating their membership row
+ok 110 - SEC-C-DB-04 an employee cannot promote themselves by updating their membership row # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.090818
+  type: 'test'
+  ...
+# Subtest: SEC-C-DB-05 an employee cannot change their own job title by direct update
+ok 111 - SEC-C-DB-05 an employee cannot change their own job title by direct update # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.08545
+  type: 'test'
+  ...
+# Subtest: SEC-C-DB-06 an employee cannot change any role through set_member_role
+ok 112 - SEC-C-DB-06 an employee cannot change any role through set_member_role # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.097528
+  type: 'test'
+  ...
+# Subtest: SEC-C-DB-07 a delegated manager cannot promote anyone
+ok 113 - SEC-C-DB-07 a delegated manager cannot promote anyone # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.081834
+  type: 'test'
+  ...
+# Subtest: SEC-C-DB-08 the owner can promote an employee to delegated manager
+ok 114 - SEC-C-DB-08 the owner can promote an employee to delegated manager # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.171991
+  type: 'test'
+  ...
+# Subtest: SEC-C-DB-09 a manager with no explicit grants cannot create tasks
+ok 115 - SEC-C-DB-09 a manager with no explicit grants cannot create tasks # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.092631
+  type: 'test'
+  ...
+# Subtest: SEC-C-DB-10 a manager with a task-creation grant can create tasks
+ok 116 - SEC-C-DB-10 a manager with a task-creation grant can create tasks # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.137568
+  type: 'test'
+  ...
+# Subtest: SEC-C-DB-11 a manager cannot grant permissions without permission-management rights
+ok 117 - SEC-C-DB-11 a manager cannot grant permissions without permission-management rights # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.102736
+  type: 'test'
+  ...
+# Subtest: SEC-C-DB-12 a delegated grant manager cannot delegate beyond their own level
+ok 118 - SEC-C-DB-12 a delegated grant manager cannot delegate beyond their own level # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.194445
+  type: 'test'
+  ...
+# Subtest: SEC-C-DB-13 nobody can grant permissions to the owner
+ok 119 - SEC-C-DB-13 nobody can grant permissions to the owner # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.102496
+  type: 'test'
+  ...
+# Subtest: SEC-C-DB-14 a user cannot grant permissions to themselves
+ok 120 - SEC-C-DB-14 a user cannot grant permissions to themselves # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.097317
+  type: 'test'
+  ...
+# Subtest: SEC-C-DB-15 a job title named CEO grants no database permission
+ok 121 - SEC-C-DB-15 a job title named CEO grants no database permission # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.083686
+  type: 'test'
+  ...
+# Subtest: SEC-C-DB-16 changing job titles requires team-management edit rights
+ok 122 - SEC-C-DB-16 changing job titles requires team-management edit rights # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.081854
+  type: 'test'
+  ...
+# Subtest: SEC-C-DB-17 deleting a job title in use clears it from members instead of failing
+ok 123 - SEC-C-DB-17 deleting a job title in use clears it from members instead of failing # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.096957
+  type: 'test'
+  ...
+# Subtest: SEC-C-DB-18 an owner's job title can be changed only by the owner
+ok 124 - SEC-C-DB-18 an owner's job title can be changed only by the owner # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.080642
+  type: 'test'
+  ...
+# Subtest: SEC-C-DB-19 the owner cannot be suspended by anyone
+ok 125 - SEC-C-DB-19 the owner cannot be suspended by anyone # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.173433
+  type: 'test'
+  ...
+# Subtest: SEC-C-DB-20 ownership can only be transferred by the current owner, and it moves the role
+ok 126 - SEC-C-DB-20 ownership can only be transferred by the current owner, and it moves the role # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.10569
+  type: 'test'
+  ...
+# Subtest: SEC-C-DB-21 an unknown permission key is rejected
+ok 127 - SEC-C-DB-21 an unknown permission key is rejected # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.087272
+  type: 'test'
+  ...
+# Subtest: SEC-C-DB-22 an unknown permission level is rejected
+ok 128 - SEC-C-DB-22 an unknown permission level is rejected # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.101904
+  type: 'test'
+  ...
+# Subtest: SEC-C-DB-23 explicit grants cannot be written directly, only through grant_permission
+ok 129 - SEC-C-DB-23 explicit grants cannot be written directly, only through grant_permission # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.37581
+  type: 'test'
+  ...
+# Subtest: SEC-C-DB-24 setting a grant to none overrides the role default
+ok 130 - SEC-C-DB-24 setting a grant to none overrides the role default # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.191069
+  type: 'test'
+  ...
+# Subtest: SEC-C-DB-25 demoting a manager to employee removes their explicit grants
+ok 131 - SEC-C-DB-25 demoting a manager to employee removes their explicit grants # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.188286
+  type: 'test'
+  ...
+# Subtest: SEC-C-DB-26 an employee cannot read other members' explicit grants
+ok 132 - SEC-C-DB-26 an employee cannot read other members' explicit grants # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.130327
+  type: 'test'
+  ...
+# Subtest: SEC-C-DB-27 a department-scoped grant allows task management only inside that department
+ok 133 - SEC-C-DB-27 a department-scoped grant allows task management only inside that department # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.154625
+  type: 'test'
+  ...
+# Subtest: SEC-C-DB-28 a department leader can approve submitted work in their department
+ok 134 - SEC-C-DB-28 a department leader can approve submitted work in their department # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.173193
+  type: 'test'
+  ...
+# Subtest: SEC-C-DB-29 a regular employee cannot read the team directory
+ok 135 - SEC-C-DB-29 a regular employee cannot read the team directory # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.134374
+  type: 'test'
+  ...
+# Subtest: SEC-C-DB-30 a manager with team-management view sees the directory with email addresses
+ok 136 - SEC-C-DB-30 a manager with team-management view sees the directory with email addresses # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.149877
+  type: 'test'
+  ...
+# Subtest: SEC-C-DB-31 the colleague list used by employees never includes emails or security roles
+ok 137 - SEC-C-DB-31 the colleague list used by employees never includes emails or security roles # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.130387
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-01 one task with two assignees creates two independent assignment rows
+ok 138 - SEC-D-DB-01 one task with two assignees creates two independent assignment rows # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.133703
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-02 a task cannot be assigned to a user from another workspace
+ok 139 - SEC-D-DB-02 a task cannot be assigned to a user from another workspace # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.121544
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-03 a task cannot be assigned to an arbitrary UUID that is not a member
+ok 140 - SEC-D-DB-03 a task cannot be assigned to an arbitrary UUID that is not a member # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.206163
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-04 duplicate assignees are de-duplicated
+ok 141 - SEC-D-DB-04 duplicate assignees are de-duplicated # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.096847
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-05 an employee cannot start another employee's assignment
+ok 142 - SEC-D-DB-05 an employee cannot start another employee's assignment # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.035964
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-06 starting work moves the assignment to in progress and records the start time
+ok 143 - SEC-D-DB-06 starting work moves the assignment to in progress and records the start time # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.027401
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-07 approving before submission is an invalid transition
+ok 144 - SEC-D-DB-07 approving before submission is an invalid transition # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.025348
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-08 progress is accepted only while in progress
+ok 145 - SEC-D-DB-08 progress is accepted only while in progress # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.025438
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-09 progress must be a whole number between 0 and 99 while in progress
+ok 146 - SEC-D-DB-09 progress must be a whole number between 0 and 99 while in progress # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.025259
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-10 blocking requires a reason and unblocking returns the work to in progress
+ok 147 - SEC-D-DB-10 blocking requires a reason and unblocking returns the work to in progress # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.024648
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-11 submitting sets progress to 100 and moves the task to review
+ok 148 - SEC-D-DB-11 submitting sets progress to 100 and moves the task to review # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.022584
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-12 an assignee cannot approve their own submission
+ok 149 - SEC-D-DB-12 an assignee cannot approve their own submission # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.022805
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-13 an employee without approval rights cannot approve another employee's work
+ok 150 - SEC-D-DB-13 an employee without approval rights cannot approve another employee's work # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.073141
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-14 requesting changes requires written feedback
+ok 151 - SEC-D-DB-14 requesting changes requires written feedback # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.044918
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-15 changes requested can be restarted and resubmitted
+ok 152 - SEC-D-DB-15 changes requested can be restarted and resubmitted # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.02596
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-16 approve then complete drives the task to completed
+ok 153 - SEC-D-DB-16 approve then complete drives the task to completed # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.024197
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-17 under the all-assignees rule, one completed assignee does not complete the task
+ok 154 - SEC-D-DB-17 under the all-assignees rule, one completed assignee does not complete the task # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.023155
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-18 under the any-assignee rule, one completed assignee completes the task
+ok 155 - SEC-D-DB-18 under the any-assignee rule, one completed assignee completes the task # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.023616
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-19 per-assignee progress is independent for each assignee
+ok 156 - SEC-D-DB-19 per-assignee progress is independent for each assignee # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.027421
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-20 the task-level status cannot be written directly
+ok 157 - SEC-D-DB-20 the task-level status cannot be written directly # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.023375
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-21 reassignment requires a reason and records a handoff
+ok 158 - SEC-D-DB-21 reassignment requires a reason and records a handoff # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.062705
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-22 an employee cannot reassign a task
+ok 159 - SEC-D-DB-22 an employee cannot reassign a task # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.025619
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-23 assignments cannot be inserted directly, bypassing the workflow
+ok 160 - SEC-D-DB-23 assignments cannot be inserted directly, bypassing the workflow # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.022153
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-24 activity history is recorded with the real actor and cannot be forged directly
+ok 161 - SEC-D-DB-24 activity history is recorded with the real actor and cannot be forged directly # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.022695
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-25 comments are attributed to their author and cannot be spoofed
+ok 162 - SEC-D-DB-25 comments are attributed to their author and cannot be spoofed # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.022865
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-26 a comment cannot be added to a task the author cannot see
+ok 163 - SEC-D-DB-26 a comment cannot be added to a task the author cannot see # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.022934
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-27 a due date before the start date is rejected
+ok 164 - SEC-D-DB-27 a due date before the start date is rejected # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.056445
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-28 impossible calendar date 2026-02-31 is rejected by the database
+ok 165 - SEC-D-DB-28 impossible calendar date 2026-02-31 is rejected by the database # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.093802
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-28 impossible calendar date 2026-13-01 is rejected by the database
+ok 166 - SEC-D-DB-28 impossible calendar date 2026-13-01 is rejected by the database # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.089606
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-28 impossible calendar date 2026-00-10 is rejected by the database
+ok 167 - SEC-D-DB-28 impossible calendar date 2026-00-10 is rejected by the database # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.055724
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-28 impossible calendar date 2026-04-31 is rejected by the database
+ok 168 - SEC-D-DB-28 impossible calendar date 2026-04-31 is rejected by the database # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.051468
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-29 an unknown priority is rejected
+ok 169 - SEC-D-DB-29 an unknown priority is rejected # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.050457
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-30 a title longer than 160 characters is rejected
+ok 170 - SEC-D-DB-30 a title longer than 160 characters is rejected # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.050657
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-31 an employee cannot delete a task they do not manage
+ok 171 - SEC-D-DB-31 an employee cannot delete a task they do not manage # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.048353
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-32 evidence cannot be attached by someone who is not an assignee or manager
+ok 172 - SEC-D-DB-32 evidence cannot be attached by someone who is not an assignee or manager # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.049195
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-33 a file evidence row must reference a storage path
+ok 173 - SEC-D-DB-33 a file evidence row must reference a storage path # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.047652
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-34 a dependency cannot link tasks from different workspaces
+ok 174 - SEC-D-DB-34 a dependency cannot link tasks from different workspaces # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.050367
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-35 a manager with task-management view sees every task; an employee sees only their own
+ok 175 - SEC-D-DB-35 a manager with task-management view sees every task; an employee sees only their own # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.056626
+  type: 'test'
+  ...
+# Subtest: SEC-F-DB-01 a direct conversation is created once and reused
+ok 176 - SEC-F-DB-01 a direct conversation is created once and reused # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.051017
+  type: 'test'
+  ...
+# Subtest: SEC-F-DB-02 a direct conversation with more than one other person is rejected
+ok 177 - SEC-F-DB-02 a direct conversation with more than one other person is rejected # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.099841
+  type: 'test'
+  ...
+# Subtest: SEC-F-DB-03 a group conversation can be created by an employee (baseline messaging)
+ok 178 - SEC-F-DB-03 a group conversation can be created by an employee (baseline messaging) # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.056786
+  type: 'test'
+  ...
+# Subtest: SEC-F-DB-04 a non-member cannot read a conversation or its messages
+ok 179 - SEC-F-DB-04 a non-member cannot read a conversation or its messages # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.056195
+  type: 'test'
+  ...
+# Subtest: SEC-F-DB-05 a sender cannot be spoofed when inserting a message
+ok 180 - SEC-F-DB-05 a sender cannot be spoofed when inserting a message # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.054532
+  type: 'test'
+  ...
+# Subtest: SEC-F-DB-06 a message cannot be sent into a conversation the sender is not part of
+ok 181 - SEC-F-DB-06 a message cannot be sent into a conversation the sender is not part of # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.058589
+  type: 'test'
+  ...
+# Subtest: SEC-F-DB-07 a removed member immediately loses access to the conversation history
+ok 182 - SEC-F-DB-07 a removed member immediately loses access to the conversation history # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.044808
+  type: 'test'
+  ...
+# Subtest: SEC-F-DB-08 a manager cannot read a private conversation between two employees
+ok 183 - SEC-F-DB-08 a manager cannot read a private conversation between two employees # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.07888
+  type: 'test'
+  ...
+# Subtest: SEC-F-DB-09 read receipts and unread counts update when a conversation is marked read
+ok 184 - SEC-F-DB-09 read receipts and unread counts update when a conversation is marked read # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.051448
+  type: 'test'
+  ...
+# Subtest: SEC-F-DB-10 a read receipt cannot be recorded for a message the user cannot see
+ok 185 - SEC-F-DB-10 a read receipt cannot be recorded for a message the user cannot see # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.048264
+  type: 'test'
+  ...
+# Subtest: SEC-F-DB-11 a message longer than 2000 characters is rejected
+ok 186 - SEC-F-DB-11 a message longer than 2000 characters is rejected # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.048223
+  type: 'test'
+  ...
+# Subtest: SEC-F-DB-12 message notifications go to the other members and never to the sender
+ok 187 - SEC-F-DB-12 message notifications go to the other members and never to the sender # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.047972
+  type: 'test'
+  ...
+# Subtest: SEC-F-DB-13 a group title is trimmed to 80 characters
+ok 188 - SEC-F-DB-13 a group title is trimmed to 80 characters # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.04592
+  type: 'test'
+  ...
+# Subtest: SEC-F-DB-14 a group cannot contain members from another company
+ok 189 - SEC-F-DB-14 a group cannot contain members from another company # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.045318
+  type: 'test'
+  ...
+# Subtest: SEC-F-DB-15 message bodies are stored verbatim as text, never interpreted as SQL
+ok 190 - SEC-F-DB-15 message bodies are stored verbatim as text, never interpreted as SQL # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.080592
+  type: 'test'
+  ...
+# Subtest: SEC-J-DB-01 notifications are visible only to their recipient
+ok 191 - SEC-J-DB-01 notifications are visible only to their recipient # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.117368
+  type: 'test'
+  ...
+# Subtest: SEC-J-DB-02 a recipient can mark their own notification as read
+ok 192 - SEC-J-DB-02 a recipient can mark their own notification as read # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.119731
+  type: 'test'
+  ...
+# Subtest: SEC-J-DB-03 the audit log is visible to the owner
+ok 193 - SEC-J-DB-03 the audit log is visible to the owner # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.127674
+  type: 'test'
+  ...
+# Subtest: SEC-J-DB-04 the audit log is hidden from employees
+ok 194 - SEC-J-DB-04 the audit log is hidden from employees # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.114934
+  type: 'test'
+  ...
+# Subtest: SEC-J-DB-05 audit log rows cannot be updated, even by the owner
+ok 195 - SEC-J-DB-05 audit log rows cannot be updated, even by the owner # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.096497
+  type: 'test'
+  ...
+# Subtest: SEC-J-DB-06 audit log rows cannot be deleted
+ok 196 - SEC-J-DB-06 audit log rows cannot be deleted # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.143027
+  type: 'test'
+  ...
+# Subtest: SEC-J-DB-07 granting a permission writes an audit event attributed to the granter
+ok 197 - SEC-J-DB-07 granting a permission writes an audit event attributed to the granter # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.099861
+  type: 'test'
+  ...
+# Subtest: SEC-J-DB-08 a role change writes an audit event with before and after values
+ok 198 - SEC-J-DB-08 a role change writes an audit event with before and after values # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.12506
+  type: 'test'
+  ...
+# Subtest: SEC-J-DB-09 invitation rotation is audited without storing the raw code
+ok 199 - SEC-J-DB-09 invitation rotation is audited without storing the raw code # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.102546
+  type: 'test'
+  ...
+# Subtest: SEC-J-DB-10 saved dashboards are owned by one user and hidden from everyone else
+ok 200 - SEC-J-DB-10 saved dashboards are owned by one user and hidden from everyone else # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.120193
+  type: 'test'
+  ...
+# Subtest: SEC-J-DB-11 an employee without analytics rights cannot save a dashboard layout
+ok 201 - SEC-J-DB-11 an employee without analytics rights cannot save a dashboard layout # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.101184
+  type: 'test'
+  ...
+# Subtest: SEC-J-DB-12 legal acceptances are recorded for and visible to the user only
+ok 202 - SEC-J-DB-12 legal acceptances are recorded for and visible to the user only # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.136868
+  type: 'test'
+  ...
+# Subtest: SEC-J-DB-13 account deletion requests are private to their owner
+ok 203 - SEC-J-DB-13 account deletion requests are private to their owner # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.12502
+  type: 'test'
+  ...
+# Subtest: SEC-J-DB-14 AI conversations and messages are private to their user
+ok 204 - SEC-J-DB-14 AI conversations and messages are private to their user # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.121714
+  type: 'test'
+  ...
+# Subtest: SEC-J-DB-15 every SECURITY DEFINER function pins a safe search_path
+ok 205 - SEC-J-DB-15 every SECURITY DEFINER function pins a safe search_path # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.122596
+  type: 'test'
+  ...
+# Subtest: SEC-J-DB-16 every tenant table has row level security enabled
+ok 206 - SEC-J-DB-16 every tenant table has row level security enabled # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.135415
+  type: 'test'
+  ...
+# Subtest: SEC-J-DB-17 legacy MVP tables are archived, not dropped, and unreachable to clients
+ok 207 - SEC-J-DB-17 legacy MVP tables are archived, not dropped, and unreachable to clients # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.117147
+  type: 'test'
+  ...
+# Subtest: SEC-J-DB-18 the MVP global profile policy (USING true) no longer exists
+ok 208 - SEC-J-DB-18 the MVP global profile policy (USING true) no longer exists # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.11233
+  type: 'test'
+  ...
+# Subtest: SEC-J-DB-19 a user cannot read another user's profile unless they are a team viewer in the same company
+ok 209 - SEC-J-DB-19 a user cannot read another user's profile unless they are a team viewer in the same company # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.130037
+  type: 'test'
+  ...
+# Subtest: SEC-J-DB-20 SQL injection in a task title is stored as plain text and the table survives
+ok 210 - SEC-J-DB-20 SQL injection in a task title is stored as plain text and the table survives # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.116627
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-36 a dependency loop (A needs B, B needs A) is rejected
+ok 211 - SEC-D-DB-36 a dependency loop (A needs B, B needs A) is rejected # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.116317
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-37 a task cannot depend on itself
+ok 212 - SEC-D-DB-37 a task cannot depend on itself # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.104198
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-38 starting a task is refused while a task it depends on is not completed
+ok 213 - SEC-D-DB-38 starting a task is refused while a task it depends on is not completed # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.148615
+  type: 'test'
+  ...
+# Subtest: SEC-D-DB-39 once the upstream task is completed, the downstream task can start
+ok 214 - SEC-D-DB-39 once the upstream task is completed, the downstream task can start # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.124609
+  type: 'test'
+  ...
+# Subtest: SEC-T-DB-01 an employee cannot create a task template
+ok 215 - SEC-T-DB-01 an employee cannot create a task template # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.10549
+  type: 'test'
+  ...
+# Subtest: SEC-T-DB-02 the owner can create a template that all company members can read
+ok 216 - SEC-T-DB-02 the owner can create a template that all company members can read # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.111459
+  type: 'test'
+  ...
+# Subtest: SEC-T-DB-03 templates from one company are invisible to another company
+ok 217 - SEC-T-DB-03 templates from one company are invisible to another company # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.094574
+  type: 'test'
+  ...
+# Subtest: SEC-T-DB-04 an employee cannot delete a template
+ok 218 - SEC-T-DB-04 an employee cannot delete a template # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.113172
+  type: 'test'
+  ...
+# Subtest: SEC-SESSION-01 malformed percent encoding is a controlled API error
+ok 219 - SEC-SESSION-01 malformed percent encoding is a controlled API error
+  ---
+  duration_ms: 2.292825
+  type: 'test'
+  ...
+# Subtest: SEC-SESSION-02 malformed UTF-8 percent encoding is a controlled API error
+ok 220 - SEC-SESSION-02 malformed UTF-8 percent encoding is a controlled API error
+  ---
+  duration_ms: 0.233074
+  type: 'test'
+  ...
+# Subtest: SEC-SESSION-03 duplicate access-token cookie is rejected
+ok 221 - SEC-SESSION-03 duplicate access-token cookie is rejected
+  ---
+  duration_ms: 0.167314
+  type: 'test'
+  ...
+# Subtest: SEC-SESSION-04 duplicate refresh-token cookie is rejected
+ok 222 - SEC-SESSION-04 duplicate refresh-token cookie is rejected
+  ---
+  duration_ms: 0.143998
+  type: 'test'
+  ...
+# Subtest: SEC-SESSION-05 oversized Cookie header is rejected
+ok 223 - SEC-SESSION-05 oversized Cookie header is rejected
+  ---
+  duration_ms: 0.162416
+  type: 'test'
+  ...
+# Subtest: SEC-SESSION-06 valid auth cookies are parsed without accepting arbitrary fields
+ok 224 - SEC-SESSION-06 valid auth cookies are parsed without accepting arbitrary fields
+  ---
+  duration_ms: 0.123928
+  type: 'test'
+  ...
+# Subtest: SEC-SESSION-07 empty authentication cookies are rejected
+ok 225 - SEC-SESSION-07 empty authentication cookies are rejected
+  ---
+  duration_ms: 0.216037
+  type: 'test'
+  ...
+# Subtest: SEC-SESSION-08 token control characters are rejected
+ok 226 - SEC-SESSION-08 token control characters are rejected
+  ---
+  duration_ms: 0.119691
+  type: 'test'
+  ...
+# Subtest: SEC-SESSION-09 refresh cookie covers both legacy and versioned APIs
+ok 227 - SEC-SESSION-09 refresh cookie covers both legacy and versioned APIs
+  ---
+  duration_ms: 0.522412
+  type: 'test'
+  ...
+# Subtest: SEC-SESSION-10 logout clears refresh cookie using the same /api path
+ok 228 - SEC-SESSION-10 logout clears refresh cookie using the same /api path
+  ---
+  duration_ms: 0.446958
+  type: 'test'
+  ...
+# Subtest: SEC-SESSION-11 access and refresh cookies are both HttpOnly
+ok 229 - SEC-SESSION-11 access and refresh cookies are both HttpOnly
+  ---
+  duration_ms: 0.235297
+  type: 'test'
+  ...
+# Subtest: SEC-SESSION-12 setting a session without a refresh token clears any stale refresh cookie
+ok 230 - SEC-SESSION-12 setting a session without a refresh token clears any stale refresh cookie
+  ---
+  duration_ms: 0.115345
+  type: 'test'
+  ...
+# Subtest: SEC-SESSION-13 concurrent refresh calls share one upstream token rotation
+ok 231 - SEC-SESSION-13 concurrent refresh calls share one upstream token rotation
+  ---
+  duration_ms: 9.492951
+  type: 'test'
+  ...
+# Subtest: SEC-CONFIG-01 development defaults only to localhost
+ok 232 - SEC-CONFIG-01 development defaults only to localhost
+  ---
+  duration_ms: 0.855758
+  type: 'test'
+  ...
+# Subtest: SEC-CONFIG-02 production refuses missing APP_BASE_URL
+ok 233 - SEC-CONFIG-02 production refuses missing APP_BASE_URL
+  ---
+  duration_ms: 0.081404
+  type: 'test'
+  ...
+# Subtest: SEC-CONFIG-03 production refuses HTTP origins
+ok 234 - SEC-CONFIG-03 production refuses HTTP origins
+  ---
+  duration_ms: 0.253384
+  type: 'test'
+  ...
+# Subtest: SEC-CONFIG-04 production accepts canonical HTTPS origin
+ok 235 - SEC-CONFIG-04 production accepts canonical HTTPS origin
+  ---
+  duration_ms: 0.115736
+  type: 'test'
+  ...
+# Subtest: SEC-CONFIG-05 URL credentials, path, query, and fragment are refused
+ok 236 - SEC-CONFIG-05 URL credentials, path, query, and fragment are refused
+  ---
+  duration_ms: 0.141815
+  type: 'test'
+  ...
+# Subtest: SEC-CONFIG-06 localhost HTTP remains available in development
+ok 237 - SEC-CONFIG-06 localhost HTTP remains available in development
+  ---
+  duration_ms: 0.085239
+  type: 'test'
+  ...
+# Subtest: SEC-CONFIG-07 trust proxy does not accept a blanket true value
+ok 238 - SEC-CONFIG-07 trust proxy does not accept a blanket true value
+  ---
+  duration_ms: 0.295118
+  type: 'test'
+  ...
+# Subtest: SEC-CONFIG-08 trust proxy accepts explicit hop count
+ok 239 - SEC-CONFIG-08 trust proxy accepts explicit hop count
+  ---
+  duration_ms: 0.136216
+  type: 'test'
+  ...
+# Subtest: SEC-CONFIG-09 trust proxy rejects excessive hop count
+ok 240 - SEC-CONFIG-09 trust proxy rejects excessive hop count
+  ---
+  duration_ms: 0.150768
+  type: 'test'
+  ...
+# Subtest: SEC-CONFIG-10 trust proxy accepts explicit IP list only
+ok 241 - SEC-CONFIG-10 trust proxy accepts explicit IP list only
+  ---
+  duration_ms: 0.252793
+  type: 'test'
+  ...
+# Subtest: SEC-CONFIG-11 trust proxy rejects hostnames and arbitrary tokens
+ok 242 - SEC-CONFIG-11 trust proxy rejects hostnames and arbitrary tokens
+  ---
+  duration_ms: 0.091839
+  type: 'test'
+  ...
+# Subtest: SEC-CONFIG-12 production requires HTTPS for Supabase URLs
+ok 243 - SEC-CONFIG-12 production requires HTTPS for Supabase URLs
+  ---
+  duration_ms: 0.325113
+  type: 'test'
+  ...
+# Subtest: SEC-CONFIG-13 local Supabase HTTP remains available outside production
+ok 244 - SEC-CONFIG-13 local Supabase HTTP remains available outside production
+  ---
+  duration_ms: 0.197119
+  type: 'test'
+  ...
+# Subtest: SEC-CSRF-01 valid canonical Origin and custom header are accepted
+ok 245 - SEC-CSRF-01 valid canonical Origin and custom header are accepted
+  ---
+  duration_ms: 0.282439
+  type: 'test'
+  ...
+# Subtest: SEC-CSRF-02 missing custom header is refused
+ok 246 - SEC-CSRF-02 missing custom header is refused
+  ---
+  duration_ms: 0.111389
+  type: 'test'
+  ...
+# Subtest: SEC-CSRF-03 foreign Origin is refused
+ok 247 - SEC-CSRF-03 foreign Origin is refused
+  ---
+  duration_ms: 0.172211
+  type: 'test'
+  ...
+# Subtest: SEC-CSRF-04 Origin null is refused
+ok 248 - SEC-CSRF-04 Origin null is refused
+  ---
+  duration_ms: 0.137318
+  type: 'test'
+  ...
+# Subtest: SEC-CSRF-05 missing Origin and Referer is refused
+ok 249 - SEC-CSRF-05 missing Origin and Referer is refused
+  ---
+  duration_ms: 0.114303
+  type: 'test'
+  ...
+# Subtest: SEC-CSRF-06 same-origin Referer is accepted only as fallback
+ok 250 - SEC-CSRF-06 same-origin Referer is accepted only as fallback
+  ---
+  duration_ms: 0.241166
+  type: 'test'
+  ...
+# Subtest: SEC-CSRF-07 unsafe methods are protected while safe reads pass
+ok 251 - SEC-CSRF-07 unsafe methods are protected while safe reads pass
+  ---
+  duration_ms: 0.148825
+  type: 'test'
+  ...
+# Subtest: SEC-LOG-01 log path redacts UUIDs and long tokens
+ok 252 - SEC-LOG-01 log path redacts UUIDs and long tokens
+  ---
+  duration_ms: 0.48113
+  type: 'test'
+  ...
+# Subtest: SEC-LOG-02 signup code no longer logs raw auth/database messages
+ok 253 - SEC-LOG-02 signup code no longer logs raw auth/database messages
+  ---
+  duration_ms: 0.380096
+  type: 'test'
+  ...
+# Subtest: SEC-LOG-03 central logger never prints err.message or raw DB payload
+ok 254 - SEC-LOG-03 central logger never prints err.message or raw DB payload
+  ---
+  duration_ms: 0.223959
+  type: 'test'
+  ...
+# Subtest: SEC-HTTP-01 CSRF and general API limiter run before JSON body parser
+ok 255 - SEC-HTTP-01 CSRF and general API limiter run before JSON body parser
+  ---
+  duration_ms: 0.173753
+  type: 'test'
+  ...
+# Subtest: SEC-HTTP-02 static files ignore dotfiles
+ok 256 - SEC-HTTP-02 static files ignore dotfiles
+  ---
+  duration_ms: 0.200003
+  type: 'test'
+  ...
+# Subtest: SEC-HTTP-03 production startup validates canonical configuration
+ok 257 - SEC-HTTP-03 production startup validates canonical configuration
+  ---
+  duration_ms: 0.137849
+  type: 'test'
+  ...
+# Subtest: SEC-HTTP-04 evidence JSON parser allows encoded 5 MB evidence within a bounded 7 MB request
+ok 258 - SEC-HTTP-04 evidence JSON parser allows encoded 5 MB evidence within a bounded 7 MB request
+  ---
+  duration_ms: 0.15211
+  type: 'test'
+  ...
+# Subtest: SEC-RATE-01 test scale cannot be used outside NODE_ENV=test
+ok 259 - SEC-RATE-01 test scale cannot be used outside NODE_ENV=test
+  ---
+  duration_ms: 0.213053
+  type: 'test'
+  ...
+# Subtest: SEC-RATE-02 in-memory limiter is clearly documented as process-local
+ok 260 - SEC-RATE-02 in-memory limiter is clearly documented as process-local
+  ---
+  duration_ms: 0.315158
+  type: 'test'
+  ...
+# Subtest: SEC-UPLOAD-01 avatar uploads use server-only Storage credentials
+ok 261 - SEC-UPLOAD-01 avatar uploads use server-only Storage credentials
+  ---
+  duration_ms: 0.147063
+  type: 'test'
+  ...
+# Subtest: SEC-UPLOAD-02 task evidence uploads use server-only Storage credentials
+ok 262 - SEC-UPLOAD-02 task evidence uploads use server-only Storage credentials
+  ---
+  duration_ms: 0.143978
+  type: 'test'
+  ...
+# Subtest: SEC-UPLOAD-03 task evidence authorization runs before privileged upload
+ok 263 - SEC-UPLOAD-03 task evidence authorization runs before privileged upload
+  ---
+  duration_ms: 0.107333
+  type: 'test'
+  ...
+# Subtest: SEC-UPLOAD-04 conversation attachments use server-only Storage credentials
+ok 264 - SEC-UPLOAD-04 conversation attachments use server-only Storage credentials
+  ---
+  duration_ms: 0.203519
+  type: 'test'
+  ...
+# Subtest: SEC-UPLOAD-05 direct authenticated raw upload policies are removed
+ok 265 - SEC-UPLOAD-05 direct authenticated raw upload policies are removed
+  ---
+  duration_ms: 0.315488
+  type: 'test'
+  ...
+# Subtest: SEC-AI-01 Gemini requests reject redirects
+ok 266 - SEC-AI-01 Gemini requests reject redirects
+  ---
+  duration_ms: 0.209367
+  type: 'test'
+  ...
+# Subtest: SEC-AI-02 Gemini production upstream is the official API origin
+ok 267 - SEC-AI-02 Gemini production upstream is the official API origin
+  ---
+  duration_ms: 0.229438
+  type: 'test'
+  ...
+# Subtest: SEC-AI-03 invite validation uses service-role RPC, not anonymous RPC
+ok 268 - SEC-AI-03 invite validation uses service-role RPC, not anonymous RPC
+  ---
+  duration_ms: 0.157148
+  type: 'test'
+  ...
+# Subtest: SEC-AI-04 Service Role key is referenced only in server source and env templates
+ok 269 - SEC-AI-04 Service Role key is referenced only in server source and env templates
+  ---
+  duration_ms: 5.563224
+  type: 'test'
+  ...
+# Subtest: SEC-DB-01 additive security migration exists and is included in local reset
+ok 270 - SEC-DB-01 additive security migration exists and is included in local reset
+  ---
+  duration_ms: 0.200744
+  type: 'test'
+  ...
+# Subtest: SEC-DB-02 migration revokes blanket function execution before allowlisting
+ok 271 - SEC-DB-02 migration revokes blanket function execution before allowlisting
+  ---
+  duration_ms: 0.232333
+  type: 'test'
+  ...
+# Subtest: SEC-DB-03 privileged write helpers are not granted to authenticated
+ok 272 - SEC-DB-03 privileged write helpers are not granted to authenticated
+  ---
+  duration_ms: 0.17775
+  type: 'test'
+  ...
+# Subtest: SEC-DB-04 invite validation is service-role-only
+ok 273 - SEC-DB-04 invite validation is service-role-only
+  ---
+  duration_ms: 0.181094
+  type: 'test'
+  ...
+# Subtest: SEC-DB-05 invite validation no longer returns a company name
+ok 274 - SEC-DB-05 invite validation no longer returns a company name
+  ---
+  duration_ms: 0.109676
+  type: 'test'
+  ...
+# Subtest: SEC-DB-06 all SECURITY DEFINER functions are assigned a pinned path
+ok 275 - SEC-DB-06 all SECURITY DEFINER functions are assigned a pinned path
+  ---
+  duration_ms: 0.130969
+  type: 'test'
+  ...
+# Subtest: SEC-DB-07 internal security inventory is outside the exposed public schema
+ok 276 - SEC-DB-07 internal security inventory is outside the exposed public schema
+  ---
+  duration_ms: 0.195647
+  type: 'test'
+  ...
+# Subtest: SEC-DB-08 SQL test asserts helper EXECUTE denial and approved wrapper access
+ok 277 - SEC-DB-08 SQL test asserts helper EXECUTE denial and approved wrapper access
+  ---
+  duration_ms: 0.152161
+  type: 'test'
+  ...
+# Subtest: SEC-DB-09 Storage task authorization uses matching assignee-or-manager rule
+ok 278 - SEC-DB-09 Storage task authorization uses matching assignee-or-manager rule
+  ---
+  duration_ms: 0.107063
+  type: 'test'
+  ...
+# Subtest: SEC-DB-10 local reset remains guarded before database client import
+ok 279 - SEC-DB-10 local reset remains guarded before database client import
+  ---
+  duration_ms: 0.16522
+  type: 'test'
+  ...
+# Subtest: SEC-PKG-01 no React/Next/TypeScript/Vite dependency was introduced
+ok 280 - SEC-PKG-01 no React/Next/TypeScript/Vite dependency was introduced
+  ---
+  duration_ms: 0.193453
+  type: 'test'
+  ...
+# Subtest: SEC-PKG-02 .env templates contain only blank credential placeholders
+ok 281 - SEC-PKG-02 .env templates contain only blank credential placeholders
+  ---
+  duration_ms: 0.340326
+  type: 'test'
+  ...
+# Subtest: SEC-UX-01 previously delivered 200 UI browser cases remain in the project
+ok 282 - SEC-UX-01 previously delivered 200 UI browser cases remain in the project
+  ---
+  duration_ms: 0.157108
+  type: 'test'
+  ...
+# Subtest: STO-01 avatar buckets are private with a 2 MB limit and image MIME allow-list only
+ok 283 - STO-01 avatar buckets are private with a 2 MB limit and image MIME allow-list only # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.740082
+  type: 'test'
+  ...
+# Subtest: STO-02 evidence bucket allows PDF and images but never executables or HTML
+ok 284 - STO-02 evidence bucket allows PDF and images but never executables or HTML # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.225492
+  type: 'test'
+  ...
+# Subtest: STO-03 direct authenticated avatar object insertion is denied (server-mediated upload only)
+ok 285 - STO-03 direct authenticated avatar object insertion is denied (server-mediated upload only) # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.087482
+  type: 'test'
+  ...
+# Subtest: STO-04 a user cannot write an avatar into another user's folder
+ok 286 - STO-04 a user cannot write an avatar into another user's folder # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.07281
+  type: 'test'
+  ...
+# Subtest: STO-05 a colleague can read a teammate's avatar; an outsider cannot
+ok 287 - STO-05 a colleague can read a teammate's avatar; an outsider cannot # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 1.196664
+  type: 'test'
+  ...
+# Subtest: STO-06 a non-assignee cannot attach evidence to a task
+ok 288 - STO-06 a non-assignee cannot attach evidence to a task # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.097087
+  type: 'test'
+  ...
+# Subtest: STO-07 direct assignee evidence object insertion is denied; trusted server mediation is required
+ok 289 - STO-07 direct assignee evidence object insertion is denied; trusted server mediation is required # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.117168
+  type: 'test'
+  ...
+# Subtest: STO-08 a workspace owner can read trusted evidence while an outsider cannot
+ok 290 - STO-08 a workspace owner can read trusted evidence while an outsider cannot # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.190118
+  type: 'test'
+  ...
+# Subtest: STO-09 a malformed folder name never causes an error in the policy (fails closed)
+ok 291 - STO-09 a malformed folder name never causes an error in the policy (fails closed) # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.241706
+  type: 'test'
+  ...
+# Subtest: STO-10 direct conversation-file object insertion is denied even for a conversation member
+ok 292 - STO-10 direct conversation-file object insertion is denied even for a conversation member # SKIP BLOCKED: TEST_DATABASE_URL not set
+  ---
+  duration_ms: 0.173143
+  type: 'test'
+  ...
+# Subtest: CSV-A-01 formula prefix "=1+1" is neutralised
+ok 293 - CSV-A-01 formula prefix "=1+1" is neutralised
+  ---
+  duration_ms: 3.06045
+  type: 'test'
+  ...
+# Subtest: CSV-A-02 formula prefix "+SUM(A1)" is neutralised
+ok 294 - CSV-A-02 formula prefix "+SUM(A1)" is neutralised
+  ---
+  duration_ms: 0.308918
+  type: 'test'
+  ...
+# Subtest: CSV-A-03 formula prefix "-2+3" is neutralised
+ok 295 - CSV-A-03 formula prefix "-2+3" is neutralised
+  ---
+  duration_ms: 1.326311
+  type: 'test'
+  ...
+# Subtest: CSV-A-04 formula prefix "@cmd" is neutralised
+ok 296 - CSV-A-04 formula prefix "@cmd" is neutralised
+  ---
+  duration_ms: 0.111869
+  type: 'test'
+  ...
+# Subtest: CSV-A-05 formula prefix "|calc" is neutralised
+ok 297 - CSV-A-05 formula prefix "|calc" is neutralised
+  ---
+  duration_ms: 0.163478
+  type: 'test'
+  ...
+# Subtest: CSV-A-06 formula prefix "%cmd" is neutralised
+ok 298 - CSV-A-06 formula prefix "%cmd" is neutralised
+  ---
+  duration_ms: 0.054773
+  type: 'test'
+  ...
+# Subtest: CSV-B-01 formula after whitespace or control prefix is neutralised
+ok 299 - CSV-B-01 formula after whitespace or control prefix is neutralised
+  ---
+  duration_ms: 0.322669
+  type: 'test'
+  ...
+# Subtest: CSV-B-02 formula after whitespace or control prefix is neutralised
+ok 300 - CSV-B-02 formula after whitespace or control prefix is neutralised
+  ---
+  duration_ms: 0.106572
+  type: 'test'
+  ...
+# Subtest: CSV-B-03 formula after whitespace or control prefix is neutralised
+ok 301 - CSV-B-03 formula after whitespace or control prefix is neutralised
+  ---
+  duration_ms: 0.359545
+  type: 'test'
+  ...
+# Subtest: CSV-B-04 formula after whitespace or control prefix is neutralised
+ok 302 - CSV-B-04 formula after whitespace or control prefix is neutralised
+  ---
+  duration_ms: 0.542693
+  type: 'test'
+  ...
+# Subtest: CSV-B-05 formula after whitespace or control prefix is neutralised
+ok 303 - CSV-B-05 formula after whitespace or control prefix is neutralised
+  ---
+  duration_ms: 0.154885
+  type: 'test'
+  ...
+# Subtest: CSV-B-06 formula after whitespace or control prefix is neutralised
+ok 304 - CSV-B-06 formula after whitespace or control prefix is neutralised
+  ---
+  duration_ms: 0.063566
+  type: 'test'
+  ...
+# Subtest: CSV-B-07 formula after whitespace or control prefix is neutralised
+ok 305 - CSV-B-07 formula after whitespace or control prefix is neutralised
+  ---
+  duration_ms: 0.045278
+  type: 'test'
+  ...
+# Subtest: CSV-C-01 ordinary value "plain text" is not altered beyond CSV quoting
+ok 306 - CSV-C-01 ordinary value "plain text" is not altered beyond CSV quoting
+  ---
+  duration_ms: 0.090828
+  type: 'test'
+  ...
+# Subtest: CSV-C-02 ordinary value "Quarterly report" is not altered beyond CSV quoting
+ok 307 - CSV-C-02 ordinary value "Quarterly report" is not altered beyond CSV quoting
+  ---
+  duration_ms: 0.097618
+  type: 'test'
+  ...
+# Subtest: CSV-C-03 ordinary value "123" is not altered beyond CSV quoting
+ok 308 - CSV-C-03 ordinary value "123" is not altered beyond CSV quoting
+  ---
+  duration_ms: 0.041983
+  type: 'test'
+  ...
+# Subtest: CSV-C-04 ordinary value "hello=world" is not altered beyond CSV quoting
+ok 309 - CSV-C-04 ordinary value "hello=world" is not altered beyond CSV quoting
+  ---
+  duration_ms: 0.032919
+  type: 'test'
+  ...
+# Subtest: CSV-C-05 ordinary value "a,b" is not altered beyond CSV quoting
+ok 310 - CSV-C-05 ordinary value "a,b" is not altered beyond CSV quoting
+  ---
+  duration_ms: 0.058258
+  type: 'test'
+  ...
+# Subtest: CSV-C-06 ordinary value "say \\"hi\\"" is not altered beyond CSV quoting
+ok 311 - CSV-C-06 ordinary value "say \\"hi\\"" is not altered beyond CSV quoting
+  ---
+  duration_ms: 0.042395
+  type: 'test'
+  ...
+# Subtest: CSV-C-07 ordinary value "line1\\nline2" is not altered beyond CSV quoting
+ok 312 - CSV-C-07 ordinary value "line1\\nline2" is not altered beyond CSV quoting
+  ---
+  duration_ms: 0.028884
+  type: 'test'
+  ...
+# Subtest: CSV-C-08 commas, quotes and newlines are quoted and quotes doubled
+ok 313 - CSV-C-08 commas, quotes and newlines are quoted and quotes doubled
+  ---
+  duration_ms: 0.054613
+  type: 'test'
+  ...
+# Subtest: CSV-C-09 CSV output starts with a UTF-8 BOM so spreadsheets read Arabic correctly
+ok 314 - CSV-C-09 CSV output starts with a UTF-8 BOM so spreadsheets read Arabic correctly
+  ---
+  duration_ms: 0.15145
+  type: 'test'
+  ...
+# Subtest: CSV-C-10 null and undefined become empty cells
+ok 315 - CSV-C-10 null and undefined become empty cells
+  ---
+  duration_ms: 0.061543
+  type: 'test'
+  ...
+# Subtest: DATE-01 real calendar date 2026-02-28 is accepted
+ok 316 - DATE-01 real calendar date 2026-02-28 is accepted
+  ---
+  duration_ms: 0.169877
+  type: 'test'
+  ...
+# Subtest: DATE-01 real calendar date 2024-02-29 is accepted
+ok 317 - DATE-01 real calendar date 2024-02-29 is accepted
+  ---
+  duration_ms: 0.070667
+  type: 'test'
+  ...
+# Subtest: DATE-01 real calendar date 2026-12-31 is accepted
+ok 318 - DATE-01 real calendar date 2026-12-31 is accepted
+  ---
+  duration_ms: 0.038047
+  type: 'test'
+  ...
+# Subtest: DATE-01 real calendar date 2026-01-01 is accepted
+ok 319 - DATE-01 real calendar date 2026-01-01 is accepted
+  ---
+  duration_ms: 0.030126
+  type: 'test'
+  ...
+# Subtest: DATE-02 impossible or malformed date 2026-02-31 is rejected
+ok 320 - DATE-02 impossible or malformed date 2026-02-31 is rejected
+  ---
+  duration_ms: 0.052139
+  type: 'test'
+  ...
+# Subtest: DATE-02 impossible or malformed date 2023-02-29 is rejected
+ok 321 - DATE-02 impossible or malformed date 2023-02-29 is rejected
+  ---
+  duration_ms: 0.035825
+  type: 'test'
+  ...
+# Subtest: DATE-02 impossible or malformed date 2026-13-01 is rejected
+ok 322 - DATE-02 impossible or malformed date 2026-13-01 is rejected
+  ---
+  duration_ms: 0.10526
+  type: 'test'
+  ...
+# Subtest: DATE-02 impossible or malformed date 2026-00-10 is rejected
+ok 323 - DATE-02 impossible or malformed date 2026-00-10 is rejected
+  ---
+  duration_ms: 0.050477
+  type: 'test'
+  ...
+# Subtest: DATE-02 impossible or malformed date 2026-04-31 is rejected
+ok 324 - DATE-02 impossible or malformed date 2026-04-31 is rejected
+  ---
+  duration_ms: 0.035994
+  type: 'test'
+  ...
+# Subtest: DATE-02 impossible or malformed date 2026-1-1 is rejected
+ok 325 - DATE-02 impossible or malformed date 2026-1-1 is rejected
+  ---
+  duration_ms: 0.030346
+  type: 'test'
+  ...
+# Subtest: DATE-02 impossible or malformed date 31/12/2026 is rejected
+ok 326 - DATE-02 impossible or malformed date 31/12/2026 is rejected
+  ---
+  duration_ms: 0.027111
+  type: 'test'
+  ...
+# Subtest: DATE-02 impossible or malformed date tomorrow is rejected
+ok 327 - DATE-02 impossible or malformed date tomorrow is rejected
+  ---
+  duration_ms: 0.027331
+  type: 'test'
+  ...
+# Subtest: DATE-02 impossible or malformed date 2026-02-30 is rejected
+ok 328 - DATE-02 impossible or malformed date 2026-02-30 is rejected
+  ---
+  duration_ms: 0.034733
+  type: 'test'
+  ...
+# Subtest: EMAIL-01 accepts a@b.co
+ok 329 - EMAIL-01 accepts a@b.co
+  ---
+  duration_ms: 0.148756
+  type: 'test'
+  ...
+# Subtest: EMAIL-01 accepts first.last@company.example
+ok 330 - EMAIL-01 accepts first.last@company.example
+  ---
+  duration_ms: 1.333572
+  type: 'test'
+  ...
+# Subtest: EMAIL-02 rejects "a@"
+ok 331 - EMAIL-02 rejects "a@"
+  ---
+  duration_ms: 0.077006
+  type: 'test'
+  ...
+# Subtest: EMAIL-02 rejects "@b.co"
+ok 332 - EMAIL-02 rejects "@b.co"
+  ---
+  duration_ms: 0.103968
+  type: 'test'
+  ...
+# Subtest: EMAIL-02 rejects "a b@c.co"
+ok 333 - EMAIL-02 rejects "a b@c.co"
+  ---
+  duration_ms: 0.041063
+  type: 'test'
+  ...
+# Subtest: EMAIL-02 rejects "x\\"@y.co"
+ok 334 - EMAIL-02 rejects "x\\"@y.co"
+  ---
+  duration_ms: 0.029505
+  type: 'test'
+  ...
+# Subtest: EMAIL-02 rejects "x'@y.co"
+ok 335 - EMAIL-02 rejects "x'@y.co"
+  ---
+  duration_ms: 0.027231
+  type: 'test'
+  ...
+# Subtest: EMAIL-02 rejects "a@b"
+ok 336 - EMAIL-02 rejects "a@b"
+  ---
+  duration_ms: 0.029495
+  type: 'test'
+  ...
+# Subtest: UUID-01 accepts a v4 UUID and rejects SQL-looking ids
+ok 337 - UUID-01 accepts a v4 UUID and rejects SQL-looking ids
+  ---
+  duration_ms: 0.208847
+  type: 'test'
+  ...
+# Subtest: TEXT-01 text() trims and enforces the limit
+ok 338 - TEXT-01 text() trims and enforces the limit
+  ---
+  duration_ms: 0.846563
+  type: 'test'
+  ...
+# Subtest: AVATAR-01 a real PNG is accepted
+ok 339 - AVATAR-01 a real PNG is accepted
+  ---
+  duration_ms: 0.317671
+  type: 'test'
+  ...
+# Subtest: AVATAR-02 a text file renamed to .png is rejected by its bytes
+ok 340 - AVATAR-02 a text file renamed to .png is rejected by its bytes
+  ---
+  duration_ms: 0.481399
+  type: 'test'
+  ...
+# Subtest: AVATAR-03 an SVG (script-capable) is rejected by MIME allow-list
+ok 341 - AVATAR-03 an SVG (script-capable) is rejected by MIME allow-list
+  ---
+  duration_ms: 0.090036
+  type: 'test'
+  ...
+# Subtest: AVATAR-04 an oversized photo is rejected
+ok 342 - AVATAR-04 an oversized photo is rejected
+  ---
+  duration_ms: 24.026594
+  type: 'test'
+  ...
+# Subtest: AVATAR-05 a missing photo is rejected
+ok 343 - AVATAR-05 a missing photo is rejected
+  ---
+  duration_ms: 0.230159
+  type: 'test'
+  ...
+# Subtest: AVATAR-06 non-canonical base64 photo input is rejected
+ok 344 - AVATAR-06 non-canonical base64 photo input is rejected
+  ---
+  duration_ms: 0.205242
+  type: 'test'
+  ...
+# Subtest: EVIDENCE-01 a real PDF signature is accepted
+ok 345 - EVIDENCE-01 a real PDF signature is accepted
+  ---
+  duration_ms: 0.454039
+  type: 'test'
+  ...
+# Subtest: EVIDENCE-02 image MIME with mismatched bytes is rejected
+ok 346 - EVIDENCE-02 image MIME with mismatched bytes is rejected
+  ---
+  duration_ms: 0.243629
+  type: 'test'
+  ...
+# Subtest: EVIDENCE-03 non-canonical base64 evidence is rejected
+ok 347 - EVIDENCE-03 non-canonical base64 evidence is rejected
+  ---
+  duration_ms: 0.149586
+  type: 'test'
+  ...
+# Subtest: DBSAFE-01 reset refuses without explicit allow-reset marker
+ok 348 - DBSAFE-01 reset refuses without explicit allow-reset marker
+  ---
+  duration_ms: 2.962391
+  type: 'test'
+  ...
+# Subtest: DBSAFE-02 reset refuses outside NODE_ENV=test
+ok 349 - DBSAFE-02 reset refuses outside NODE_ENV=test
+  ---
+  duration_ms: 0.223669
+  type: 'test'
+  ...
+# Subtest: DBSAFE-03 reset refuses missing TEST_DATABASE_URL
+ok 350 - DBSAFE-03 reset refuses missing TEST_DATABASE_URL
+  ---
+  duration_ms: 0.245602
+  type: 'test'
+  ...
+# Subtest: DBSAFE-04 reset refuses malformed database URL
+ok 351 - DBSAFE-04 reset refuses malformed database URL
+  ---
+  duration_ms: 0.188676
+  type: 'test'
+  ...
+# Subtest: DBSAFE-05 reset refuses non-PostgreSQL protocols
+ok 352 - DBSAFE-05 reset refuses non-PostgreSQL protocols
+  ---
+  duration_ms: 0.40856
+  type: 'test'
+  ...
+# Subtest: DBSAFE-06 reset refuses remote database hosts
+ok 353 - DBSAFE-06 reset refuses remote database hosts
+  ---
+  duration_ms: 0.23776
+  type: 'test'
+  ...
+# Subtest: DBSAFE-07 reset refuses local database names without a test segment
+ok 354 - DBSAFE-07 reset refuses local database names without a test segment
+  ---
+  duration_ms: 0.318713
+  type: 'test'
+  ...
+# Subtest: DBSAFE-08 reset accepts an explicitly approved local test database
+ok 355 - DBSAFE-08 reset accepts an explicitly approved local test database
+  ---
+  duration_ms: 0.936049
+  type: 'test'
+  ...
+# Subtest: DBSAFE-09 reset refuses the exact configured application database target
+ok 356 - DBSAFE-09 reset refuses the exact configured application database target
+  ---
+  duration_ms: 0.351112
+  type: 'test'
+  ...
+# Subtest: DBSAFE-10 reset refuses the same application target even if credentials differ
+ok 357 - DBSAFE-10 reset refuses the same application target even if credentials differ
+  ---
+  duration_ms: 0.491215
+  type: 'test'
+  ...
+# Subtest: DBSAFE-11 reset ignores non-Postgres application URLs when comparing DB targets
+ok 358 - DBSAFE-11 reset ignores non-Postgres application URLs when comparing DB targets
+  ---
+  duration_ms: 0.302638
+  type: 'test'
+  ...
+# Subtest: DBSAFE-12 reset refuses a marker value other than 1
+ok 359 - DBSAFE-12 reset refuses a marker value other than 1
+  ---
+  duration_ms: 0.166362
+  type: 'test'
+  ...
+1..359
+# tests 359
+# suites 0
+# pass 134
+# fail 0
+# cancelled 0
+# skipped 225
+# todo 0
+# duration_ms 742.853523

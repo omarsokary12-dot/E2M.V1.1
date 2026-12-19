@@ -1,0 +1,2 @@
+-- Optional seed. Intentionally empty: E2M creates data through the app after sign-up.
+-- Never put real user data or secrets in this file.

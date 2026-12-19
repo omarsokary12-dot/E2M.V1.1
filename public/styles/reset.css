@@ -1,0 +1,16 @@
+/* Minimal, predictable reset. No opinions about brand; those live in base.css. */
+*, *::before, *::after { box-sizing: border-box; }
+* { margin: 0; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-behavior: auto; }
+body { min-height: 100vh; min-height: 100svh; line-height: var(--leading-body); }
+img, picture, svg, video, canvas { display: block; max-width: 100%; }
+img { height: auto; }
+input, button, textarea, select { font: inherit; color: inherit; }
+button { background: none; border: 0; padding: 0; cursor: pointer; }
+button:disabled, [aria-disabled="true"] { cursor: not-allowed; }
+a { color: inherit; }
+p, h1, h2, h3, h4, h5, h6, ul, ol, dl, dd, figure { margin: 0; }
+ul[role="list"], ol[role="list"] { list-style: none; padding: 0; }
+table { border-collapse: collapse; border-spacing: 0; }
+dialog { border: 0; padding: 0; background: transparent; color: inherit; max-width: none; max-height: none; }
+[hidden] { display: none !important; }

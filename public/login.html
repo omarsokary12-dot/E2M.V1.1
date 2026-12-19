@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="auto">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Sign in · Employee 2 Manager</title>
+  <meta name="description" content="Sign in to your E2M workspace." />
+  <meta name="robots" content="noindex,nofollow" />
+  <link rel="canonical" href="__APP_ORIGIN__/login.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Employee 2 Manager" />
+  <meta property="og:title" content="Sign in · Employee 2 Manager" />
+  <meta property="og:description" content="Sign in to your E2M workspace." />
+  <meta property="og:url" content="__APP_ORIGIN__/login.html" />
+  <meta property="og:image" content="__APP_ORIGIN__/assets/og-image-1200x630.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Employee 2 Manager" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Sign in · Employee 2 Manager" />
+  <meta name="twitter:description" content="Sign in to your E2M workspace." />
+  <meta name="twitter:image" content="__APP_ORIGIN__/assets/og-image-1200x630.png" />
+  <link rel="icon" href="/assets/e2m-logo.png" type="image/png" />
+  <meta name="theme-color" content="#2B2D5D" />
+  <link rel="stylesheet" href="/styles/tokens.css" />
+  <link rel="stylesheet" href="/styles/reset.css" />
+  <link rel="stylesheet" href="/styles/base.css" />
+  <link rel="stylesheet" href="/styles/layout.css" />
+  <link rel="stylesheet" href="/styles/components.css" />
+  <link rel="stylesheet" href="/styles/motion.css" />
+  <link rel="stylesheet" href="/styles/responsive.css" />
+  <link rel="stylesheet" href="/styles/auth.css" />
+  <script src="/shared/core.js" defer></script>
+  <script src="/shared/design-elements.js" defer></script>
+  <script src="/shared/i18n.js" defer></script>
+  <script src="/shared/motion.js" defer></script>
+  <script src="/shared/ui.js" defer></script>
+  <script src="/shared/api.js" defer></script>
+  <script src="/shared/auth.js" defer></script>
+  <script src="/shared/pages/form-common.js" defer></script>
+  <script src="/shared/pages/login.js" defer></script>
+  <link rel="stylesheet" href="/styles/premium.css" />
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<div class="auth-utility" aria-label="Display preferences">
+  <button class="icon-btn" type="button" data-theme-toggle aria-label="Change theme" title="Theme: system"><e2m-icon name="sun" aria-hidden="true"></e2m-icon></button>
+  <button class="language-toggle" type="button" data-language-toggle aria-label="Switch language to Arabic">AR</button>
+</div>
+<div class="auth-page">
+  <aside class="auth-aside" aria-label="About E2M">
+    <a class="brand" href="/"><img class="brand-mark" src="/assets/e2m-logo.png" alt="" width="40" height="40" /><span class="brand-text">Employee 2 Manager</span></a>
+    <div><h1>Welcome back.</h1><p>Pick up where you left off. Your tasks, reviews and conversations are in your workspace.</p></div>
+    <div class="auth-preview" aria-hidden="true">
+      <div class="auth-preview-top"><span>Workspace snapshot</span><span class="auth-preview-status">Live workspace</span></div>
+      <div class="auth-preview-metrics">
+        <div class="auth-preview-metric">TEAM ACTIVITY<strong>•••</strong></div>
+        <div class="auth-preview-metric">TASK FLOW<strong>↗</strong></div>
+        <div class="auth-preview-metric">PROGRESS<strong>✓</strong></div>
+      </div>
+      <div class="auth-preview-chart"><i style="--i:0;height:35%"></i><i style="--i:1;height:54%"></i><i style="--i:2;height:43%"></i><i style="--i:3;height:76%"></i><i style="--i:4;height:61%"></i><i style="--i:5;height:88%"></i><i style="--i:6;height:70%"></i><i style="--i:7;height:96%"></i><i style="--i:8;height:78%"></i></div>
+    </div>
+    <ul class="auth-points"><li>Stay signed in on this device for up to 30 days with a secure HttpOnly refresh cookie.</li><li>Sign-in attempts are limited to slow down guessing.</li><li>You see only the tasks your role allows.</li></ul>
+  </aside>
+  <main id="content" class="auth-main" tabindex="-1">
+    <div class="auth-card">
+      <h2>Sign in</h2>
+      <p class="muted">Use the email and password you registered with.</p>
+      <div class="alert alert-info" id="login-info" role="status"></div>
+      <div class="alert" id="login-alert" role="alert"></div>
+      <form class="auth-form" id="login-form" novalidate>
+        <div class="field">
+          <label for="email">Work email</label>
+          <input id="email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required />
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <div class="input-group">
+            <input id="password" name="password" type="password" autocomplete="current-password" maxlength="200" required />
+            <button class="icon-btn" type="button" data-toggle-password aria-controls="password" aria-pressed="false" aria-label="Show password"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button>
+          </div>
+        </div>
+        <button class="btn btn-block btn-lg" type="submit" id="login-submit">Sign in</button>
+      </form>
+      <div class="auth-foot"><a href="/forgot-password.html">Forgot your password?</a><a href="/signup.html">Create an account</a></div>
+    </div>
+  </main>
+</div>
+</body>
+</html>

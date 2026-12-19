@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="auto">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Create an account · Employee 2 Manager</title>
+  <meta name="description" content="Create a company workspace or join with an invitation code." />
+  <meta name="robots" content="noindex,nofollow" />
+  <link rel="canonical" href="__APP_ORIGIN__/signup.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Employee 2 Manager" />
+  <meta property="og:title" content="Create an account · Employee 2 Manager" />
+  <meta property="og:description" content="Create a company workspace or join with an invitation code." />
+  <meta property="og:url" content="__APP_ORIGIN__/signup.html" />
+  <meta property="og:image" content="__APP_ORIGIN__/assets/og-image-1200x630.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Employee 2 Manager" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Create an account · Employee 2 Manager" />
+  <meta name="twitter:description" content="Create a company workspace or join with an invitation code." />
+  <meta name="twitter:image" content="__APP_ORIGIN__/assets/og-image-1200x630.png" />
+  <link rel="icon" href="/assets/e2m-logo.png" type="image/png" />
+  <meta name="theme-color" content="#2B2D5D" />
+  <link rel="stylesheet" href="/styles/tokens.css" />
+  <link rel="stylesheet" href="/styles/reset.css" />
+  <link rel="stylesheet" href="/styles/base.css" />
+  <link rel="stylesheet" href="/styles/layout.css" />
+  <link rel="stylesheet" href="/styles/components.css" />
+  <link rel="stylesheet" href="/styles/motion.css" />
+  <link rel="stylesheet" href="/styles/responsive.css" />
+  <link rel="stylesheet" href="/styles/auth.css" />
+  <script src="/shared/core.js" defer></script>
+  <script src="/shared/design-elements.js" defer></script>
+  <script src="/shared/i18n.js" defer></script>
+  <script src="/shared/motion.js" defer></script>
+  <script src="/shared/ui.js" defer></script>
+  <script src="/shared/api.js" defer></script>
+  <script src="/shared/auth.js" defer></script>
+  <script src="/shared/pages/form-common.js" defer></script>
+  <script src="/shared/pages/signup.js" defer></script>
+  <script src="/shared/file-picker.js" defer></script>
+  <link rel="stylesheet" href="/styles/premium.css" />
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<div class="auth-utility" aria-label="Display preferences">
+  <button class="icon-btn" type="button" data-theme-toggle aria-label="Change theme" title="Theme: system"><e2m-icon name="sun" aria-hidden="true"></e2m-icon></button>
+  <button class="language-toggle" type="button" data-language-toggle aria-label="Switch language to Arabic">AR</button>
+</div>
+<div class="auth-page">
+  <aside class="auth-aside" aria-label="About E2M">
+    <a class="brand" href="/"><img class="brand-mark" src="/assets/e2m-logo.png" alt="" width="40" height="40" /><span class="brand-text">Employee 2 Manager</span></a>
+    <div><h1>Set up your workspace.</h1><p>Company owners create a new workspace. Employees join an existing one with an invitation code from their administrator.</p></div>
+    <div class="auth-preview" aria-hidden="true">
+      <div class="auth-preview-top"><span>Workspace snapshot</span><span class="auth-preview-status">Live workspace</span></div>
+      <div class="auth-preview-metrics">
+        <div class="auth-preview-metric">TEAM ACTIVITY<strong>•••</strong></div>
+        <div class="auth-preview-metric">TASK FLOW<strong>↗</strong></div>
+        <div class="auth-preview-metric">PROGRESS<strong>✓</strong></div>
+      </div>
+      <div class="auth-preview-chart"><i style="--i:0;height:35%"></i><i style="--i:1;height:54%"></i><i style="--i:2;height:43%"></i><i style="--i:3;height:76%"></i><i style="--i:4;height:61%"></i><i style="--i:5;height:88%"></i><i style="--i:6;height:70%"></i><i style="--i:7;height:96%"></i><i style="--i:8;height:78%"></i></div>
+    </div>
+    <ul class="auth-points"><li>Each company is a separate workspace.</li><li>Your photo appears to colleagues in your workspace.</li><li>Legal terms and privacy are accepted at sign-up.</li></ul>
+  </aside>
+  <main id="content" class="auth-main" tabindex="-1">
+    <div class="auth-card">
+      <section data-state="form">
+        <h2>Create your account</h2>
+        <p class="muted">Company owners create a workspace. Employees join with an invitation code.</p>
+        <div class="alert" id="signup-alert" role="alert"></div>
+        <form class="auth-form" id="signup-form" novalidate>
+      <fieldset class="field" style="border:0;padding:0;margin:0;min-width:0">
+        <legend class="label" style="margin-bottom:var(--space-3)">I am setting up E2M as</legend>
+        <div class="choice-group">
+          <label class="choice"><input type="radio" name="role" value="owner" checked /><span><strong>Company owner</strong><small>Create a new workspace for my company.</small></span></label>
+          <label class="choice"><input type="radio" name="role" value="employee" /><span><strong>Employee</strong><small>Join an existing workspace with an invitation code.</small></span></label>
+        </div>
+      </fieldset>
+      <div class="field-row">
+        <div class="field"><label for="fullName">Full name</label><input id="fullName" name="fullName" type="text" autocomplete="name" maxlength="120" required /><div class="field-error"></div></div>
+        <div class="field"><label for="email">Work email</label><input id="email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required /><div class="field-error"></div></div>
+      </div>
+      <div class="field-row">
+        <div class="field"><label for="password">Password</label><div class="input-group"><input id="password" name="password" type="password" autocomplete="new-password" minlength="10" maxlength="200" required aria-describedby="pw-label" /><button class="icon-btn" type="button" data-toggle-password aria-controls="password" aria-pressed="false" aria-label="Show password"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button></div><div class="strength" id="pw-meter" data-level="0" aria-hidden="true"><i></i><i></i><i></i><i></i></div><p class="hint" id="pw-label">Use 10 to 72 characters with at least one letter and one number.</p><div class="field-error"></div></div>
+        <div class="field"><label for="confirmPassword">Confirm password</label><div class="input-group"><input id="confirmPassword" name="confirmPassword" type="password" autocomplete="new-password" maxlength="200" required /><button class="icon-btn" type="button" data-toggle-password aria-controls="confirmPassword" aria-pressed="false" aria-label="Show password"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button></div><div class="field-error"></div></div>
+      </div>
+      <div class="photo-field">
+        <div class="photo-slot" id="photo-preview" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c.6-3.3 3-5 6-5s5.4 1.7 6 5"/><path d="M16 11l2 2 4-4"/></svg></div>
+        <div class="field">
+          <label for="photo">Profile photo <span class="optional">required</span></label>
+          <input id="photo" name="photo" type="file" accept="image/jpeg,image/png,image/webp" required aria-required="true" aria-describedby="photo-hint" />
+          <p class="hint" id="photo-hint">JPEG, PNG or WebP, up to 3 MB. Your photo helps colleagues recognise you.</p>
+          <div class="field-error" id="photo-error" role="alert"></div>
+        </div>
+      </div>
+      <section data-role-section="owner" class="stack" aria-label="Company details">
+        <div class="field"><label for="companyName">Company name</label><input id="companyName" name="companyName" type="text" maxlength="160" autocomplete="organization" required /><div class="field-error"></div></div>
+        <div class="field-row">
+          <div class="field"><label for="website">Company website <span class="optional">optional</span></label><input id="website" name="website" type="url" maxlength="200" autocomplete="url" placeholder="https://example.com" /><div class="field-error"></div></div>
+          <div class="field"><label for="industry">Industry <span class="optional">optional</span></label>
+            <select id="industry" name="industry"><option value="">Select an industry</option><option>Construction</option><option>Education</option><option>Finance</option><option>Healthcare</option><option>Manufacturing</option><option>Professional services</option><option>Retail</option><option>Technology</option><option>Other</option></select></div>
+        </div>
+        <div class="field" style="max-width:320px"><label for="companySize">Company size <span class="optional">optional</span></label>
+          <select id="companySize" name="companySize"><option value="">Select a size</option><option>1–10</option><option>11–50</option><option>51–200</option><option>201–1000</option><option>1000+</option></select></div>
+      </section>
+      <section data-role-section="employee" class="stack" aria-label="Invitation">
+        <div class="field">
+          <label for="inviteCode">Invitation code</label>
+          <input id="inviteCode" name="inviteCode" class="code" type="text" autocapitalize="characters" autocomplete="off" spellcheck="false" maxlength="19" placeholder="E2M-XXXX-XXXX-XXXX" aria-describedby="invite-hint" required />
+          <p class="hint" id="invite-hint">Ask your company administrator for the code.</p>
+          <div class="field-error"></div>
+        </div>
+      </section>
+          <div class="check" style="margin-top:var(--space-2)">
+            <input id="terms" name="terms" type="checkbox" required />
+            <label for="terms">I accept the <a href="/terms.html">Terms</a> and the <a href="/privacy.html">Privacy Policy</a>.</label>
+          </div>
+          <div id="signup-progress" class="upload-progress" hidden>
+            <div class="progress-label"><span id="signup-progress-label">Starting</span></div>
+            <div class="progress progress-lg" id="signup-progress-bar" role="progressbar" aria-label="Setup progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div>
+          </div>
+          <button class="btn btn-block btn-lg btn-accent" type="submit" id="signup-submit">Create account</button>
+        </form>
+        <div class="auth-foot"><span>Already registered?</span><a href="/login.html">Sign in</a></div>
+      </section>
+      <section data-state="confirm" class="auth-state" hidden tabindex="-1">
+        <div class="auth-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div>
+        <h2>Confirm your email</h2>
+        <p class="muted" style="margin-top:var(--space-3)">We sent a confirmation link to <strong id="confirm-email"></strong>. Open it to activate your account, then sign in to continue to your workspace.</p>
+        <div class="cluster" style="margin-top:var(--space-6)"><a class="btn btn-accent" href="/login.html">Go to sign in</a></div>
+      </section>
+    </div>
+  </main>
+</div>
+</body>
+</html>

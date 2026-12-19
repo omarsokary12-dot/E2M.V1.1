@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="auto">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Platform Admin · Employee 2 Manager</title>
+  <meta name="robots" content="noindex,nofollow" />
+  <meta name="theme-color" content="#2B2D5D" />
+  <link rel="icon" href="/assets/e2m-logo.png" type="image/png" />
+  <link rel="stylesheet" href="/styles/tokens.css" />
+  <link rel="stylesheet" href="/styles/reset.css" />
+  <link rel="stylesheet" href="/styles/base.css" />
+  <link rel="stylesheet" href="/styles/components.css" />
+  <link rel="stylesheet" href="/styles/admin.css" />
+  <script src="/shared/core.js" defer></script>
+  <script src="/shared/design-elements.js" defer></script>
+  <script src="/shared/i18n.js" defer></script>
+  <script src="/shared/api.js" defer></script>
+  <script src="/shared/auth.js" defer></script>
+  <script src="/shared/pages/admin.js" defer></script>
+  <link rel="stylesheet" href="/styles/premium.css" />
+</head>
+<body class="admin-body">
+  <header class="admin-topbar">
+    <a class="admin-brand" href="/" aria-label="Employee 2 Manager home"><img src="/assets/e2m-logo.png" alt="" /><span>Employee 2 Manager</span></a>
+    <div class="admin-top-actions"><span class="admin-pill"><i></i> Private control center</span><button class="icon-btn" type="button" data-theme-toggle aria-label="Change theme" title="Theme: system"><e2m-icon name="monitor"></e2m-icon></button><button class="language-toggle" type="button" data-language-toggle aria-label="Switch language to Arabic">AR</button><button type="button" class="btn btn-ghost btn-sm" id="admin-signout">Sign out</button></div>
+  </header>
+  <main class="admin-wrap">
+    <section class="admin-heading">
+      <div><p class="admin-kicker">PLATFORM OPERATIONS</p><h1>Admin overview</h1><p class="admin-subtitle">A read-only snapshot of your E2M platform and service configuration.</p></div>
+      <button class="btn btn-primary" type="button" id="admin-refresh">Refresh data</button>
+    </section>
+    <div class="admin-alert" id="admin-alert" role="status" aria-live="polite">Checking your secure admin session…</div>
+    <section class="admin-metrics" aria-label="Platform metrics">
+      <article class="admin-metric"><span>Registered users</span><strong data-count="users">—</strong><small>Profiles in the database</small></article>
+      <article class="admin-metric"><span>Workspaces</span><strong data-count="workspaces">—</strong><small>Company accounts</small></article>
+      <article class="admin-metric"><span>Memberships</span><strong data-count="memberships">—</strong><small>Workspace memberships</small></article>
+      <article class="admin-metric"><span>Tasks</span><strong data-count="tasks">—</strong><small>All workspaces</small></article>
+      <article class="admin-metric"><span>Messages</span><strong data-count="messages">—</strong><small>Conversation messages</small></article>
+      <article class="admin-metric"><span>Notifications</span><strong data-count="notifications">—</strong><small>Delivery records</small></article>
+      <article class="admin-metric"><span>Audit events</span><strong data-count="auditEvents">—</strong><small>Platform activity records</small></article>
+    </section>
+    <section class="admin-section">
+      <div class="admin-section-head"><div><h2>Service health</h2><p>Configuration status only. Secret values are never displayed.</p></div><span class="admin-updated" id="admin-updated">Not refreshed yet</span></div>
+      <div class="admin-services">
+        <div class="admin-service"><span>Application</span><strong id="service-app" data-state="pending">Checking</strong></div>
+        <div class="admin-service"><span>Supabase</span><strong id="service-supabase" data-state="pending">Checking</strong></div>
+        <div class="admin-service"><span>Gemini</span><strong id="service-gemini" data-state="pending">Checking</strong></div>
+        <div class="admin-service"><span>Admin access</span><strong data-state="ok">Restricted to your configured user ID</strong></div>
+      </div>
+    </section>
+    <section class="admin-section admin-security-note">
+      <div class="admin-note-icon" aria-hidden="true">✓</div>
+      <div><h2>Security boundary</h2><p>This panel is protected by a server-side Supabase user ID check. Workspace roles, email addresses, browser flags and hidden links do not grant platform-admin access. This build exposes aggregate counts only and provides no destructive controls.</p></div>
+    </section>
+    <footer class="admin-footer">© 2026 Employee 2 Manager. All rights reserved.</footer>
+  </main>
+</body>
+</html>
